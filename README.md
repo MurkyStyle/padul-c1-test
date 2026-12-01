@@ -11,6 +11,8 @@ Aplicación web móvil para preparar el proceso de Administrativo C1 del Ayuntam
 
 ## Banco de preguntas auditado
 
-El banco se está sustituyendo por preguntas procedentes exclusivamente de cuestionarios oficiales publicados por administraciones públicas. Cada incorporación debe registrar organismo convocante, fecha, enlace directo al cuestionario y enlace a la plantilla correctora o resolución definitiva. No se publicarán en este repositorio copias de los PDFs fuente: se conservarán sus enlaces oficiales.
+La auditoría cubre administraciones de toda España, no solo de Andalucía. Se priorizan los exámenes de Administrativo/a C1 de Administración General local; los de otros subgrupos solo se usarán, identificados como tales, en materias comunes que coincidan con el temario de Padul. El inventario y los enlaces oficiales están en [SOURCES.md](SOURCES.md).
 
-Las preguntas provisionales de desarrollo se retirarán a medida que se incorporen entradas auditadas. Para el examen prevalece siempre el texto vigente de la norma y la plantilla definitiva del órgano convocante.
+Cada incorporación oficial debe registrar organismo convocante, fecha, enlace directo al cuestionario y enlace a la plantilla correctora o resolución definitiva. No se publicarán en este repositorio copias de los PDFs fuente: se conservarán sus enlaces oficiales.
+
+Mientras se completa el banco, las preguntas de desarrollo existentes se muestran con la etiqueta **“Práctica IA · no oficial”**. No se presentarán como exámenes reales. Para el examen prevalece siempre el texto vigente de la norma y la plantilla definitiva del órgano convocante.
