@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pregunta oficial auditada para Padul C1",
+  "type": "object",
+  "required": [
+    "id",
+    "topic",
+    "prompt",
+    "choices",
+    "correctIndex",
+    "source"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "topic": { "type": "integer", "minimum": 1, "maximum": 40 },
+    "prompt": { "type": "string", "minLength": 1 },
+    "choices": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": { "type": "string" }
+    },
+    "correctIndex": { "type": "integer", "minimum": 0, "maximum": 3 },
+    "source": {
+      "type": "object",
+      "required": ["authority", "process", "examDate", "questionNumber", "questionUrl", "answerKeyUrl"],
+      "properties": {
+        "authority": { "type": "string" },
+        "process": { "type": "string" },
+        "examDate": { "type": "string", "format": "date" },
+        "questionNumber": { "type": "integer", "minimum": 1 },
+        "questionUrl": { "type": "string", "format": "uri" },
+        "answerKeyUrl": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

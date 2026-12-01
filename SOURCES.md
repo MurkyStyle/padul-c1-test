@@ -10,3 +10,5 @@
 ## Criterio de admisión
 
 Una pregunta se incorpora solo si se puede asociar a un tema de Padul y existe una respuesta oficial verificable. Se excluirán preguntas anuladas, rectificadas sin plantilla definitiva y preguntas específicas de normativa ajena al temario de Padul.
+
+Cada registro deberá ajustarse a [`OFFICIAL_QUESTION_SCHEMA.json`](OFFICIAL_QUESTION_SCHEMA.json): organismo, proceso, fecha, número de pregunta, enlace al cuestionario y enlace a su plantilla. Así se podrá retirar una pregunta si una resolución posterior la anula o cambia su respuesta.
