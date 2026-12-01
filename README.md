@@ -19,4 +19,4 @@ La auditoría cubre administraciones de toda España, no solo de Andalucía. Se 
 
 Cada incorporación oficial debe registrar organismo convocante, fecha, enlace directo al cuestionario y enlace a la plantilla correctora o resolución definitiva. No se publicarán en este repositorio copias de los PDFs fuente: se conservarán sus enlaces oficiales.
 
-Mientras se completa el banco, las preguntas de desarrollo existentes se muestran con la etiqueta **“Práctica IA · no oficial”**. No se presentarán como exámenes reales. Para el examen prevalece siempre el texto vigente de la norma y la plantilla definitiva del órgano convocante.
+La aplicación solo utiliza preguntas oficiales que hayan sido cotejadas con su cuestionario y plantilla. No se incluyen preguntas generadas por IA. Para el examen prevalece siempre el texto vigente de la norma y la plantilla definitiva del órgano convocante.

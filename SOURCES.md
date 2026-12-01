@@ -19,4 +19,4 @@ Una pregunta se incorpora solo si se puede asociar a un tema de Padul y existe u
 
 Cada pregunta oficial deberá ajustarse a [`OFFICIAL_QUESTION_SCHEMA.json`](OFFICIAL_QUESTION_SCHEMA.json): organismo, proceso, fecha, número de pregunta, enlace al cuestionario y enlace a su plantilla. Así se podrá retirar una pregunta si una resolución posterior la anula o cambia su respuesta.
 
-Las preguntas de práctica creadas por IA no se harán pasar por oficiales: llevarán la etiqueta visible **“Práctica IA · no oficial”**, no se contabilizarán como oficiales y enlazarán a la norma vigente que las fundamenta.
+La aplicación no utilizará preguntas creadas por IA. Solo se publicarán preguntas oficiales con cuestionario y plantilla verificables.
