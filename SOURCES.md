@@ -12,6 +12,7 @@ La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C
 | Localizada; falta el cuestionario | Comunitat Valenciana · C1 local | Ajuntament de Benissanó, 1 plaza de Administrativo/a C1 | 24/09/2024 | Pendiente de localizar en su sede oficial | [Plantilla oficial](https://ajuntamentbenissano.es/wp-content/uploads/2024/09/Plantilla-Respuestas-corregido.pdf) |
 | Materias comunes; C2 | Comunidad de Madrid · local | Ayuntamiento de Madrid, Auxiliar Administrativo/a, modelo A de llamamiento extraordinario | 2025 | [Cuestionario oficial](https://www.madrid.es/UnidadWeb/Contenidos/Oposiciones/2022/AuxiliarAdministrativoTL/Ficheros/256plModeloALlamaExtra.pdf) | [Plantilla oficial corregida](https://www.madrid.es/UnidadWeb/Contenidos/Oposiciones/2022/AuxiliarAdministrativoTL/Ficheros/256plAnexoPlantA.pdf) |
 | Materias comunes; autonómico | Andalucía · C1 | Junta de Andalucía, C1.1000 Cuerpo Administrativo | 2025 | [Cuestionario oficial](https://www.juntadeandalucia.es/sites/default/files/2025-03/C1.1000_Caratula_Cuestionario.pdf) | Portal oficial del proceso |
+| Materias comunes; ofimática | Andalucía · C2 | Junta de Andalucía, C2.1000 Cuerpo de Auxiliares Administrativos, ejercicio único | 16/03/2025 | [Cuestionario oficial](https://www.juntadeandalucia.es/sites/default/files/2025-03/C2.1000_Cuestionario.pdf) | [Plantilla definitiva oficial](https://portalempleopublico.juntadeandalucia.es/sites/default/files/proceso_selectivo/cuertionarios_plantillas/C2.1000_Plantilla%28F%29_0.pdf) |
 
 ## Criterio de admisión
 
@@ -19,4 +20,4 @@ Una pregunta se incorpora solo si se puede asociar a un tema de Padul y existe u
 
 Cada pregunta oficial deberá ajustarse a [`OFFICIAL_QUESTION_SCHEMA.json`](OFFICIAL_QUESTION_SCHEMA.json): organismo, proceso, fecha, número de pregunta, enlace al cuestionario y enlace a su plantilla. Así se podrá retirar una pregunta si una resolución posterior la anula o cambia su respuesta.
 
-La aplicación no utilizará preguntas creadas por IA. Solo se publicarán preguntas oficiales con cuestionario y plantilla verificables.
+Las preguntas oficiales se priorizan siempre. Para que cada tema pueda alcanzar el objetivo de 100 preguntas, los déficits podrán completarse con preguntas de práctica generadas por IA, pero se identifican expresamente en pantalla como **“Práctica IA · no oficial”** y nunca se presentan como preguntas reales de examen.
