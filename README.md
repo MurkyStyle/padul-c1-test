@@ -5,7 +5,7 @@ Aplicación web móvil para preparar el proceso de Administrativo C1 del Ayuntam
 ## Diseño de estudio
 
 - Selector desplegable con el número y título de cada tema.
-- Tests aleatorios de 20 preguntas del tema elegido, sin repeticiones en un mismo intento.
+- Tests aleatorios de 20 preguntas del tema elegido, sin repeticiones en un mismo intento. Cada tema necesita un banco mínimo de 100 preguntas antes de habilitar sus tests estándar, para que cada intento sea realmente distinto.
 - Fallos almacenados por tema y eliminados al responder correctamente en un repaso posterior.
 - Enlace de repaso a la norma aplicable tras un fallo.
 
