@@ -2,6 +2,10 @@
 
 Aplicación web móvil para preparar el proceso de Administrativo C1 del Ayuntamiento de Padul.
 
+## Instalación en el móvil
+
+La aplicación es una PWA: abre la web publicada con Chrome en Android y elige **Instalar aplicación** (o **Añadir a pantalla de inicio**). Se creará un icono de Padul C1 y se abrirá a pantalla completa. Tras abrirla una primera vez, el contenido de la aplicación queda disponible sin conexión.
+
 ## Diseño de estudio
 
 - Selector desplegable con el número y título de cada tema.
