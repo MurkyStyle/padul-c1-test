@@ -31,3 +31,18 @@ Pendiente de auditoría sustantiva: contraste individual de la respuesta marcada
 | 13 | Junta de Gobierno Local obligatoria en municipios de más de 5.000 habitantes | Correcta | LBRL, art. 20.1.b |
 
 Las preguntas anteriores se mantienen. La comprobación se realiza contra el texto vigente de la LBRL, incluida su modificación publicada en 2026.
+
+## Comprobaciones sustantivas: procedimiento administrativo
+
+| Tema | Punto contrastado | Resultado | Norma vigente |
+| --- | --- | --- | --- |
+| 16 | Días hábiles: se excluyen sábados, domingos y festivos | Correcta | Ley 39/2015, art. 30 |
+| 16 | Silencio en procedimientos iniciados a solicitud: regla general estimatoria, con excepciones | Correcta | Ley 39/2015, art. 24 |
+| 17 | Expediente electrónico: índice numerado/autenticado de documentos | Correcta | Ley 39/2015, art. 70 |
+| 18 | Motivación: referencia sucinta a hechos y fundamentos de Derecho | Correcta | Ley 39/2015, art. 35 |
+| 20 | Ejecución subsidiaria: actos no personalísimos realizables por tercero | Correcta | Ley 39/2015, art. 102 |
+| 21 | Recurso de alzada: contra actos que no ponen fin a la vía administrativa; un mes frente a acto expreso | Correcta | Ley 39/2015, arts. 121 y 122 |
+| 22 | *Non bis in idem*: identidad de sujeto, hecho y fundamento | Correcta | Ley 40/2015, art. 31 |
+| 23 | Anulación de acto no implica por sí sola indemnización | Correcta | Ley 40/2015, art. 32.1 |
+
+Estas comprobaciones se han realizado sobre las preguntas conservadas tras el saneamiento inicial. Sigue pendiente el cotejo individual del resto de preguntas no oficiales.
