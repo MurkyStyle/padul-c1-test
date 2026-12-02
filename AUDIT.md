@@ -162,3 +162,14 @@ Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo
 | 46 | Patrimonio **autonómico** andaluz (Ley 4/1986), no patrimonio de entidades locales del tema 35 de Padul. | **Excluida** (`junta-c11000-2025-q46`). |
 
 El cuestionario C1 es una fuente oficial; para elevar su trazabilidad se mantiene pendiente vincular la URL de la plantilla definitiva específica en el registro de fuentes. La respuesta no se considerará verificada por plantilla hasta completar ese enlace, aunque sí se ha contrastado jurídicamente cuando existe referencia normativa vigente.
+
+## Cotejo y pertinencia: Junta de Andalucía C1.1000 promoción interna 2024
+
+Las **23 preguntas** de este bloque se han contrastado con sus referencias normativas. Procedimiento, fuentes, contratación, subvenciones, igualdad y responsabilidad patrimonial son pertinentes para los temas de Padul y sus respuestas se mantienen conformes con las normas vigentes.
+
+| Preguntas | Resultado | Decisión |
+|---:|---|---|
+| 1, 6, 7, 12, 16 y 27 | Constitución, jerarquía normativa, potestad reglamentaria, tratados e igualdad. | Conservadas. |
+| 2, 11, 14, 17, 20, 26, 31, 33 y 42 | Notificaciones, eficacia, recursos, avocación, motivación, publicación y recusación. | Conservadas. |
+| 10, 15, 19, 29, 35 y 39 | Contratación, subvenciones y responsabilidad patrimonial. | Conservadas. |
+| 21 y 38 | Afectación y régimen de bienes de **patrimonio autonómico andaluz** bajo Ley 4/1986, ajeno al tema de patrimonio de entidades locales de Padul. | **Excluidas** (`junta-c11000-pi-2024-q21` y `junta-c11000-pi-2024-q38`). |
