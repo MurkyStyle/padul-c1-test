@@ -161,6 +161,16 @@ Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vig
 
 Las seis preguntas se han adscrito al tema 29 (contratación) o al 30 (subvenciones). Estaban activas, pero sin tema, y por eso no entraban en los tests de repaso por materia.
 
+### Vigencia material: régimen local y órganos municipales
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 22 a 25 | Conservadas: potestad reglamentaria local, consejos sectoriales de diputaciones, suficiencia financiera y atribuciones no delegables del Pleno provincial. | Ley 5/2010 de Autonomía Local de Andalucía; CE, art. 142; LBRL, art. 33. |
+| 27 y 28 | Conservadas: delegación de competencias a municipios y Comisión Especial de Cuentas. | LBRL, arts. 27.3 y 116. |
+| 29 y 30 | Conservadas: padrón en residencia habitual y creación de municipios desde núcleos territorialmente diferenciados de 4.000 habitantes. | LBRL, arts. 15 y 13.2. |
+
+No se han detectado respuestas desactualizadas o ambiguas en este tramo. Todas las preguntas ya estaban clasificadas en los temas 7, 11 a 14.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
