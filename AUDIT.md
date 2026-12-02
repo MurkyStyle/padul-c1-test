@@ -189,6 +189,16 @@ La exclusión no altera el resultado del examen de Granada; aplica el criterio d
 | 63 y 65 | Conservadas y adscritas al tema 27: instructor del expediente e incompatibilidades del personal directivo local. | RD 33/1986, art. 38; LBRL, disposición adicional 15.ª; Ley 53/1984. |
 | 66 | **Excluida** (`granada-c1-2025-q66`). La separación del servicio es posible para falta muy grave, pero también puede imponerse suspensión de funciones; las opciones A y B no permiten una única respuesta material. | TREBEP, art. 96; régimen disciplinario aplicable. |
 
+### Vigencia material: Constitución, prevención e igualdad
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 1, 2 y 4 | Conservadas: asilo, garantías de derechos y unidad jurisdiccional. | CE, arts. 13.4, 53.1 y 117.5. |
+| 6 a 9 | Conservadas: Delegados del Gobierno, competencias autonómicas, autonomía local andaluza y límites reglamentarios. | Ley 40/2015, art. 72.4; CE, art. 148; Estatuto de Andalucía; Ley 39/2015, art. 128. |
+| 11 a 13 | Conservadas: objeto y carácter de la LPRL, e inclusión de la variable sexo. | Ley 31/1995, art. 2; LO 3/2007, art. 20. |
+
+No se han detectado respuestas desactualizadas ni ambigüedades. Las diez preguntas ya estaban correctamente adscritas a los temas 1 a 5 y 8 a 9.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
