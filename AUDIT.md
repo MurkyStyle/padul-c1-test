@@ -74,3 +74,18 @@ El criterio de esta tabla es deliberadamente doble: la respuesta de examen se co
 ## Ajuste del filtro de seguridad
 
 Las preguntas de práctica sin artículo o referencia concreta siguen excluidas. En cambio, se reactivan las preguntas identificadas como oficiales aunque su campo interno de referencia sea genérico: su cuestionario y plantilla son una fuente verificable de la respuesta. Este cambio recupera las preguntas oficiales pendientes de completar con el enlace jurídico o técnico actual, sin presentar como fiables las preguntas genéricas sin origen.
+
+## Cotejo documental de preguntas oficiales: Alcalá la Real 2025
+
+Se ha contrastado el bloque de diez preguntas incorporadas del cuestionario de Administrativo/a C1 de 09/09/2025 con su plantilla definitiva. Las respuestas guardadas para las preguntas 2, 3, 4, 5, 6, 7, 8, 11 y 13 son, respectivamente, **A, A, B, C, B, C, C, C y A**, y coinciden con la plantilla. Sus referencias materiales (CE, LBRL, ROF y LCSP) se mantienen vigentes para el contenido preguntado.
+
+| Pregunta | Plantilla | Contraste vigente | Decisión |
+|---:|:---:|---|---|
+| 2, 3, 4, 5, 7 | A, A, B, C, C | Competencias CE y elementos, vecino y órganos municipales de LBRL. | Conservadas. |
+| 6 | B | Los bienes patrimoniales son enajenables conforme a su régimen jurídico. | Conservada. |
+| 8 | C | La inscripción en ROLECE o equivalente se exige en el abierto simplificado (LCSP, art. 159.4.a). | Conservada. |
+| 11 | C | Sesiones ordinarias, de periodicidad preestablecida, y extraordinarias; estas pueden ser urgentes (ROF, art. 78). | Conservada. |
+| 13 | A | El allanamiento o la renuncia no figuran entre las causas del art. 211.1 LCSP. | Conservada. |
+| 14 | B | **No tiene una única opción correcta.** El art. 40.3 LPRL ordena informar tanto a Delegados de Prevención como al empresario; ambas alternativas aparecían separadas. La plantilla marca B. | **Excluida del test.** |
+
+La exclusión no cuestiona que fuera una pregunta real: protege el estudio de Padul frente a una pregunta con doble respuesta materialmente correcta. Queda identificada por `alcala-real-c1-2025-q14` para evitar que reaparezca al regenerar el banco.
