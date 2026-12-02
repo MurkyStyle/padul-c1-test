@@ -211,3 +211,17 @@ Se han revisado las **20 preguntas oficiales** incorporadas del examen modelo de
 | 18 a 20 y 22 | Datos anónimos, prueba del consentimiento, obligación legal y categorías especiales. | RGPD, considerandos 26 y 42; arts. 5.2, 6.1.c y 9. |
 
 La numeración 17 y 21 no aparece en el banco porque no fue incorporada en la selección inicial; no es una anulación posterior. El origen queda visible en cada pregunta como **«Oficial · AEPD, examen modelo DPD 2024»** y el enlace al cuestionario y a su plantilla consta en `SOURCES.md`.
+
+## Cotejo completo: procedimiento y administración digital, C2 Junta 2025
+
+Las preguntas oficiales 3, 5 a 8, 10, 16, 19 y 20 se han cotejado con la Ley 39/2015 y, para Carpeta Ciudadana, con su desarrollo reglamentario. Todas encajan en los temas 15 a 21 de Padul y tienen una respuesta única conforme a la normativa vigente.
+
+| Preguntas | Materia | Base de contraste |
+|---:|---|---|
+| 3 | Recurso de alzada: plazo máximo de resolución. | Ley 39/2015, art. 122.2. |
+| 5 a 8 y 10 | Instrucción, caducidad, motivación, declaración responsable y derechos de las personas interesadas. | Ley 39/2015, arts. 21, 35.1.g, 53, 69 y 75. |
+| 16 | Deber de colaboración y límites de entrada domiciliaria. | Ley 39/2015, art. 18; CE, art. 18.2. |
+| 19 | Requisitos de validez del documento administrativo electrónico. | Ley 39/2015, art. 26. |
+| 20 | Contenido mínimo de la Carpeta Ciudadana. | RD 203/2021, art. 19. |
+
+En la pregunta 7 se ha corregido la transcripción: donde decía «procedimientos iniciados a instancia de parte» pasa a decir «procedimientos iniciados de oficio», que es la redacción vigente del artículo 35.1.g de la Ley 39/2015. La respuesta D ya era la correcta; la corrección elimina la contradicción del enunciado.
