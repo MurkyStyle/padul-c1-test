@@ -152,6 +152,15 @@ Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vig
 | 58 | Correcta: las ordenanzas fiscales siguen su régimen específico de publicación y entrada en vigor. | TRLRHL, art. 17.4. |
 | 59 | Correcta: los reglamentos no pueden tipificar delitos, faltas ni infracciones administrativas; la reserva de ley gobierna el régimen sancionador. | Ley 40/2015, art. 27. |
 
+### Vigencia material: contratación y subvenciones
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 67 a 69 | Conservadas: perfeccionamiento de contratos basados en acuerdo marco, publicación de formalización y límite de concesiones de servicios sin obras. | LCSP, arts. 36.3, 154 y 29.6.b. |
+| 70 a 72 | Conservadas: inicio de concurrencia competitiva, propuesta ordinaria y subvenciones nominativas de concesión directa. | Ley 38/2003, arts. 22.2.a, 23 y 24.4. |
+
+Las seis preguntas se han adscrito al tema 29 (contratación) o al 30 (subvenciones). Estaban activas, pero sin tema, y por eso no entraban en los tests de repaso por materia.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
