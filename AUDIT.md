@@ -188,3 +188,13 @@ Las **23 preguntas** de este bloque se han contrastado con sus referencias norma
 El temario oficial desarrollado de Padul denomina el tema 39 **«Windows y gestión de archivos»**. No incluye LibreOffice Writer, Calc, Draw, Impress o Math. Por ello, se han excluido de los tests **80 preguntas oficiales** de la Junta que, aunque sean válidas en sus procesos C1/C2, pertenecen a ofimática LibreOffice o a plataformas internas de la Junta y no al programa de Padul.
 
 Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento general del sistema operativo, archivos, navegador, AutoFirma y seguridad informática básica. Las preguntas retiradas permanecen en el código como fuente histórica, pero el filtro de auditoría impide que se sirvan en un test de Padul.
+
+## Cotejo y pertinencia: C2 Junta 2025, materias no ofimáticas
+
+| Materia y preguntas | Resultado | Decisión |
+|---|---|---|
+| Procedimiento, recursos y administración electrónica (3, 5 a 8, 10, 16, 19 y 20) | Contenido compatible con los temas 15 a 21; respuestas concordantes con Ley 39/2015. | Conservadas. |
+| Constitución, Estatuto y régimen local (23 a 28, 44 a 51) | Contenido relevante para los temas 1, 4, 11, 12 y 14. | Conservadas. |
+| Igualdad y protección de datos (56, 59 a 61) | Contenido relacionado con temas 9 y 37. | Conservadas. |
+| Windows y seguridad (64 a 67) | Sistema operativo, autenticación multifactor, ransomware y formatos de imagen: encajan en los temas 39 y 40. | Conservadas. |
+| 33 a 38 | Presupuesto y ejecución presupuestaria **de la Junta de Andalucía**, no de entidades locales. | **Excluidas** (`junta-c21000-2025-q33` a `q38`). |
