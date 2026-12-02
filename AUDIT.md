@@ -250,6 +250,12 @@ Se ha revisado el cuestionario oficial y su **plantilla definitiva**. Se han inc
 
 Se excluyen de este bloque las preguntas de Office 365, bases de datos, Excel, Outlook, normativa y organización exclusiva de la Administración General del Estado, así como las anuladas 23, 45, 56 y 70. El motivo es mantener la fidelidad al programa de Padul y evitar que una pregunta oficial ajena parezca materia exigible.
 
+### Cotejo y pertinencia: INAP C1 AGE, OEP 2021-2022 (ejercicio 2023)
+
+Se ha cotejado el cuestionario con la **plantilla definitiva** y se han incorporado 31 preguntas compatibles: régimen local, Constitución, procedimiento, igualdad, contratación, empleo público, protección de datos, administración digital, Windows y seguridad informática. La trazabilidad se conserva mediante el prefijo `inap-advo-l-2023-*`.
+
+No se incorporan las preguntas anuladas (41, 55, 57 y 63), las de Office/Access/Excel/Outlook ni cuestiones de organización exclusiva de la Administración General del Estado. La pregunta 26 se excluye también por haber quedado desactualizada tras la reforma constitucional de 2024.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
