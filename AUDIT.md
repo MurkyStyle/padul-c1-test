@@ -182,3 +182,9 @@ Las **23 preguntas** de este bloque se han contrastado con sus referencias norma
 | 16, supuesto 2.3 y supuesto 2.6 | LibreOffice Impress, AutoFirma y referencias absolutas de Calc. | Conservadas para el tema 39. |
 | 12 | Uso del servicio interno «Consigna» de la Junta de Andalucía para ficheros grandes. | **Excluida**: servicio específico ajeno a Padul (`junta-c11000-2019-s2-s1-q12`). |
 | Supuesto 2.30 | Configuración concreta de «Vacaciones» en WebMail de la Junta. | **Excluida**: herramienta interna específica (`junta-c11000-2019-s2-s2-q30`). |
+
+## Ajuste de alcance: ofimática C2 frente al tema 39 de Padul
+
+El temario oficial desarrollado de Padul denomina el tema 39 **«Windows y gestión de archivos»**. No incluye LibreOffice Writer, Calc, Draw, Impress o Math. Por ello, se han excluido de los tests **80 preguntas oficiales** de la Junta que, aunque sean válidas en sus procesos C1/C2, pertenecen a ofimática LibreOffice o a plataformas internas de la Junta y no al programa de Padul.
+
+Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento general del sistema operativo, archivos, navegador, AutoFirma y seguridad informática básica. Las preguntas retiradas permanecen en el código como fuente histórica, pero el filtro de auditoría impide que se sirvan en un test de Padul.
