@@ -225,3 +225,13 @@ Las preguntas oficiales 3, 5 a 8, 10, 16, 19 y 20 se han cotejado con la Ley 39/
 | 20 | Contenido mínimo de la Carpeta Ciudadana. | RD 203/2021, art. 19. |
 
 En la pregunta 7 se ha corregido la transcripción: donde decía «procedimientos iniciados a instancia de parte» pasa a decir «procedimientos iniciados de oficio», que es la redacción vigente del artículo 35.1.g de la Ley 39/2015. La respuesta D ya era la correcta; la corrección elimina la contradicción del enunciado.
+
+## Cotejo completo: Constitución, Estatuto y régimen local, C2 Junta 2025
+
+Este bloque C2 se usa únicamente como fuente secundaria para materias coincidentes con el temario C1 de Padul; la procedencia C2 queda identificada en la app. Se han cotejado las preguntas con la Constitución, el Estatuto de Autonomía y la LBRL.
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 23, 28 y 44 a 47 | Conservadas: Administración Local en la CE, competencias provinciales, reforma del art. 49 en 2024, amparo, libertad de información y vivienda. | CE, arts. 53.2, 20.5, 47, 137 a 142 y 49; LBRL, art. 33. |
+| 24, 26 y 48 a 51 | Conservadas: clases de competencias andaluzas, Fondo de Compensación, Presidencia, Parlamento, Junta y Defensor del Pueblo Andaluz. | CE, art. 158.2; Estatuto de Autonomía, arts. 42, 117 y preceptos institucionales aplicables. |
+| 25 | **Excluida** (`junta-c21000-2025-q25`). La plantilla definitiva marca A («aguas minerales y termales»), pero la opción B reproduce de forma muy cercana otra competencia exclusiva del mismo art. 50.1 del Estatuto («recursos y aprovechamientos hidráulicos»). | Se aplica el criterio de una única respuesta inequívoca para un test C1 de Padul. |
