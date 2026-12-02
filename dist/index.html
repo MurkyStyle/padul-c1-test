@@ -1203,6 +1203,19 @@ const AUDIT_TOPIC_OVERRIDES={
  'granada-c1-2025-q53':['23','Responsabilidad patrimonial'],'granada-c1-2025-q54':['23','Responsabilidad patrimonial'],'granada-c1-2025-q55':['13','Órganos municipales'],'granada-c1-2025-q56':['13','Órganos municipales'],'granada-c1-2025-q57':['13','Órganos municipales'],'granada-c1-2025-q58':['25','Ordenanzas y reglamentos'],'granada-c1-2025-q59':['22','Régimen sancionador']
 };
 AUDIT_TOPIC_OVERRIDES['junta-c11000-2019-s2-s2-q3']=['15','Administración electrónica'];
+const AUDIT_LEGACY_TOPIC_BY_QUESTION={
+ 'Para que exista responsabilidad patrimonial, el daño debe ser:':['23','Responsabilidad patrimonial'],
+ 'Como regla general, los acuerdos de órganos colegiados locales se adoptan por:':['24','Órganos colegiados'],
+ 'La aprobación inicial de ordenanzas y reglamentos locales corresponde normalmente a:':['25','Ordenanzas y reglamentos'],
+ 'Las funciones que implican ejercicio de potestades públicas corresponden:':['26','Empleo público: clases y carrera'],
+ 'La compatibilidad para una segunda actividad pública:':['27','Incompatibilidades y régimen disciplinario'],
+ 'El valor estimado del contrato incluye, entre otros conceptos:':['28','Contratación pública: principios y elementos'],
+ 'El procedimiento ordinario de concesión de subvenciones es:':['30','Subvenciones']
+};
+Q_ALL.forEach((q,index)=>{
+ const legacyTopic=AUDIT_LEGACY_TOPIC_BY_QUESTION[q?.[2]];if(legacyTopic){q[0]=legacyTopic[0];q[1]=legacyTopic[1];}
+ if(!q?.[8]){if(String(q?.[7]||'').startsWith('Oficial'))q[8]='official-legacy-'+index;else{q[7]='Práctica IA · no oficial';q[8]='ia-legacy-'+index;}}
+});
 Q_ALL.forEach(q=>{const topic=AUDIT_TOPIC_OVERRIDES[q?.[8]];if(topic){q[0]=topic[0];q[1]=topic[1];}});
 const AUDIT_EXCLUDED_IDS=new Set(['alcala-real-c1-2025-q14','granada-c1-2025-q31','granada-c1-2025-q38','granada-c1-2025-q66','junta-c11000-2025-q46','junta-c11000-2025-q72','junta-c11000-pi-2024-q21','junta-c11000-pi-2024-q38','junta-c11000-2019-s2-s1-q12','junta-c11000-2019-s2-s2-q30','las-gabias-c1-2024-q10','junta-c21000-2025-q25','junta-c21000-2025-q33','junta-c21000-2025-q34','junta-c21000-2025-q35','junta-c21000-2025-q36','junta-c21000-2025-q37','junta-c21000-2025-q38']);
 const isOfficeOrJuntaToolOutsidePadul=q=>{const origin=String(q?.[7]||'');if(origin.includes('C2.1000, segundo ejercicio 2021')||origin.includes('C2.1000, segundo ejercicio extraordinario 2021'))return true;if(origin.includes('C2.1000, ejercicio único 2025'))return /pregunta (?:6[89]|[789]\d|100|de reserva 15[5-7])/.test(origin);return origin.includes('C1.1000 libre OEP 2022-2023, 2025, pregunta 73')||origin.includes('C1.1000 libre OEP 2022-2023, 2025, pregunta 74')||origin.includes('C1.1000 libre OEP 2022-2023, 2025, pregunta 75')||origin.includes('2017-2019, segundo ejercicio, supuesto 1 pregunta 16')||origin.includes('2017-2019, segundo ejercicio, supuesto 2 pregunta 6')};

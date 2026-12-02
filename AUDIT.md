@@ -231,6 +231,10 @@ No se han detectado respuestas desactualizadas ni ambiguas en este bloque.
 | Las Gabias 10 | **Excluida** (`las-gabias-c1-2024-q10`). | JavaScript interpretado por navegadores es programación/web, no seguridad informática básica del tema 40. |
 | C1 Junta 2019, supuesto 1.13 a 1.15; C2 Junta 65 y 66 | Conservadas en el tema 40. | Cierre de sesión, copias corporativas, conducta TIC, MFA y ransomware son seguridad informática básica. |
 
+### Normalización de trazabilidad y temas
+
+La pasada final detectó 77 preguntas heredadas con referencia jurídica, pero sin etiqueta de origen ni identificador. Se han identificado expresamente como **«Práctica IA · no oficial»** y se les ha asignado un identificador estable; no se presentan como preguntas reales de examen. Las nueve preguntas oficiales de Alcalá la Real que carecían de ID interno también reciben un identificador estable conservando su procedencia oficial. Finalmente, se han asignado los siete temas que faltaban (23 a 28 y 30), por lo que ninguna pregunta activa queda sin tema.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
