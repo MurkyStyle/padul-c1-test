@@ -198,3 +198,16 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 | Igualdad y protección de datos (56, 59 a 61) | Contenido relacionado con temas 9 y 37. | Conservadas. |
 | Windows y seguridad (64 a 67) | Sistema operativo, autenticación multifactor, ransomware y formatos de imagen: encajan en los temas 39 y 40. | Conservadas. |
 | 33 a 38 | Presupuesto y ejecución presupuestaria **de la Junta de Andalucía**, no de entidades locales. | **Excluidas** (`junta-c21000-2025-q33` a `q38`). |
+
+## Cotejo completo: AEPD, examen modelo DPD 2024
+
+Se han revisado las **20 preguntas oficiales** incorporadas del examen modelo de la Agencia Española de Protección de Datos (preguntas 1 a 16, 18 a 20 y 22). Se ha comprobado la correspondencia entre el enunciado, la respuesta guardada y el examen oficial, y se han contrastado los conceptos con el RGPD y la LOPDGDD vigentes. No se ha detectado ninguna respuesta múltiple, anulada o incompatible con el temario de Padul.
+
+| Bloque de preguntas | Respuesta y vigencia comprobadas | Base de contraste |
+|---|---|---|
+| 1 a 10 | Especialidad, dato personal, minimización, ejecución contractual, finalidad, transparencia, lealtad, régimen sancionador, proporcionalidad e integridad/confidencialidad. | RGPD, arts. 4, 5 y 6; LOPDGDD, art. 72. |
+| 11 y 12 | Conservación limitada de facturas conforme a la prescripción fiscal y deber de exactitud. | RGPD, art. 5.1.d y e; Ley 58/2003, art. 66. |
+| 13 a 16 | Consentimiento, retirada, compatibilidad de finalidades y datos biométricos. | RGPD, arts. 4.11, 7.3, 6.4 y 9. |
+| 18 a 20 y 22 | Datos anónimos, prueba del consentimiento, obligación legal y categorías especiales. | RGPD, considerandos 26 y 42; arts. 5.2, 6.1.c y 9. |
+
+La numeración 17 y 21 no aparece en el banco porque no fue incorporada en la selección inicial; no es una anulación posterior. El origen queda visible en cada pregunta como **«Oficial · AEPD, examen modelo DPD 2024»** y el enlace al cuestionario y a su plantilla consta en `SOURCES.md`.
