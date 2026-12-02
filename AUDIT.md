@@ -203,6 +203,16 @@ No se han detectado respuestas desactualizadas ni ambigüedades. Las diez pregun
 
 Se han asignado los 17 ítems oficiales que seguían activos sin tema a sus materias de Padul: organización administrativa (3), órganos municipales (13), responsabilidad patrimonial (23), ordenanzas y reglamentos (25), contratación (28 y 29) y régimen sancionador (22). Las respuestas habían sido cotejadas con su plantilla y normativa; esta corrección asegura que se incluyan en los tests por tema.
 
+### Vigencia material: contratación y responsabilidad, C1 Junta 2025
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 10, 20, 32 y 58 | Conservadas: calificación del software a medida, duración de contratos menores, aptitud de personas jurídicas y composición del precio. | LCSP, arts. 16.3.b, 29.8, 66.1 y 102.1. |
+| 40, 53 y 64 | Conservadas: perfil de contratante, viabilidad en concesiones y límite de la emergencia. | LCSP, arts. 63.1, 120.1 y 285.2. |
+| 13, 50 y 52 | Conservadas: prescripción por daños físicos, informe del servicio y silencio en responsabilidad patrimonial. | Ley 39/2015, arts. 67.1, 81.1 y 91.3. |
+
+No se han detectado respuestas desactualizadas ni ambiguas en este bloque.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
