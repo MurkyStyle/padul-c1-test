@@ -147,3 +147,18 @@ Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vig
 | 55 a 57 | Correctas: voto particular, inclusión obligatoria de ruegos y preguntas en sesiones ordinarias y fijación por la Presidencia de la Junta de Gobierno Local. | ROF, arts. 82.4, 97.4 y 112.3. |
 | 58 | Correcta: las ordenanzas fiscales siguen su régimen específico de publicación y entrada en vigor. | TRLRHL, art. 17.4. |
 | 59 | Correcta: los reglamentos no pueden tipificar delitos, faltas ni infracciones administrativas; la reserva de ley gobierna el régimen sancionador. | Ley 40/2015, art. 27. |
+
+## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
+
+Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
+
+| Pregunta | Resultado | Decisión |
+|---:|---|---|
+| 1, 2, 4, 13 a 16, 18, 22, 28, 29, 31, 34, 35, 42, 44, 50, 52, 57 y 68 | Procedimiento, actos, responsabilidad y recursos: respuestas conformes con Ley 39/2015 o Ley 40/2015 vigentes. | Conservadas. |
+| 3, 7, 12, 47 y 49 | Constitución, Estatuto andaluz y Defensor del Pueblo: contenidos compatibles con materias comunes de Padul. | Conservadas. |
+| 9, 10, 20, 32, 40, 53, 58 y 64 | Contratación: órganos, contratos menores, perfiles, concesiones, precio y emergencia. | Conservadas. |
+| 41 | Protección de datos: consentimiento de menor de más de catorce años. | Conservada. |
+| 72 a 75 | Informática: cookie y LibreOffice Calc. | Conservadas como preguntas oficiales de práctica; su actualización técnica se comprobará con documentación del fabricante. |
+| 46 | Patrimonio **autonómico** andaluz (Ley 4/1986), no patrimonio de entidades locales del tema 35 de Padul. | **Excluida** (`junta-c11000-2025-q46`). |
+
+El cuestionario C1 es una fuente oficial; para elevar su trazabilidad se mantiene pendiente vincular la URL de la plantilla definitiva específica en el registro de fuentes. La respuesta no se considerará verificada por plantilla hasta completar ese enlace, aunque sí se ha contrastado jurídicamente cuando existe referencia normativa vigente.
