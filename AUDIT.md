@@ -181,6 +181,14 @@ No se han detectado respuestas desactualizadas o ambiguas en este tramo. Todas l
 
 La exclusión no altera el resultado del examen de Granada; aplica el criterio de estudio actualizado y respuesta única que rige el banco de Padul.
 
+### Vigencia material: empleo público y régimen disciplinario
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 60 y 61 | Conservadas y adscritas al tema 26: clases de personal y definición de carrera profesional. | Ley 5/2023 de Función Pública de Andalucía, art. 12; TREBEP, art. 16.2. |
+| 63 y 65 | Conservadas y adscritas al tema 27: instructor del expediente e incompatibilidades del personal directivo local. | RD 33/1986, art. 38; LBRL, disposición adicional 15.ª; Ley 53/1984. |
+| 66 | **Excluida** (`granada-c1-2025-q66`). La separación del servicio es posible para falta muy grave, pero también puede imponerse suspensión de funciones; las opciones A y B no permiten una única respuesta material. | TREBEP, art. 96; régimen disciplinario aplicable. |
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
