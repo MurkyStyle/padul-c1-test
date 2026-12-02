@@ -199,6 +199,10 @@ La exclusión no altera el resultado del examen de Granada; aplica el criterio d
 
 No se han detectado respuestas desactualizadas ni ambigüedades. Las diez preguntas ya estaban correctamente adscritas a los temas 1 a 5 y 8 a 9.
 
+### Clasificación pendiente resuelta: preguntas oficiales ya auditadas
+
+Se han asignado los 17 ítems oficiales que seguían activos sin tema a sus materias de Padul: organización administrativa (3), órganos municipales (13), responsabilidad patrimonial (23), ordenanzas y reglamentos (25), contratación (28 y 29) y régimen sancionador (22). Las respuestas habían sido cotejadas con su plantilla y normativa; esta corrección asegura que se incluyan en los tests por tema.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
