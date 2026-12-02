@@ -102,3 +102,17 @@ Se ha cotejado el cuestionario oficial de 8 plazas de Administrativo/a C1 del Ay
 | 63, 65 a 72 | C, B, A, A, C, A, A, A, B | Coinciden con plantilla. |
 
 La coincidencia anterior verifica la **respuesta oficial del examen**. La auditoría jurídica de vigencia se aplica después por materias: no se asume que una plantilla de 2025 convierta automáticamente en actual una regla que haya podido modificarse. Se priorizarán para ese contraste individual las cuestiones que citan Ley 39/2015, Ley 40/2015, LBRL, LCSP, empleo público y haciendas locales.
+
+### Vigencia material: procedimiento y recursos
+
+Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vigente de las Leyes 39/2015 y 40/2015.
+
+| Preguntas | Resultado | Base de contraste |
+|---|---|---|
+| 19, 20 | Correctas: condición de interesado y asistencia en medios electrónicos. | Ley 39/2015, arts. 4 y 13. |
+| 33, 34, 36, 39 | Correctas: silencio estimatorio confirmatorio, irrecurribilidad de ampliación, reposición potestativa y cómputo en registros. | Ley 39/2015, arts. 24.3, 23.2, 123 y 31. |
+| 37 | Correcta: los efectos de la delegación se imputan al órgano delegante. | Ley 40/2015, art. 9.4. |
+| 40 a 43 | Correctas: nulidad con efectos *ex tunc*, medio señalado por el interesado, convalidación de incompetencia jerárquica y cuestiones incidentales. | Ley 39/2015, arts. 41.3, 52 y 74. |
+| 45 a 51 | Correctas: caducidad y prescripción, ejecución subsidiaria, retorno a tramitación ordinaria, silencio en alzada, vía administrativa y sanción. | Ley 39/2015, arts. 95, 96, 114 y 122; Ley 40/2015, art. 26. |
+| 31 | **Sin respuesta única con el texto vigente.** El art. 38 de la Ley 40/2015 exige identificación del titular y medios para sugerencias y quejas, pero no configura como «contenido mínimo» ninguna de las tres alternativas. | **Excluida** (`granada-c1-2025-q31`). |
+| 38 | Pregunta oficial conservada solo como terminología administrativa; el término «compulsa» no es la denominación central de la Ley 39/2015 actual, que emplea «copia auténtica». | Pendiente de sustitución por una versión actualizada si se usa como práctica normativa. |
