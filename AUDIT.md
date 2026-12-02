@@ -11,6 +11,14 @@ Una pregunta se conserva en el test solo si tiene cuatro opciones, una respuesta
 - Banco resultante: 1.123 preguntas únicas.
 - Preguntas oficiales con procedencia identificada: 281.
 
+## Filtro de referencias verificables
+
+Tras el contraste estructural se localizaron 622 preguntas que solo citaban una etiqueta genérica (por ejemplo, “Tema 2”) o carecían de referencia. No se han borrado del código, pero se han excluido temporalmente de los tests hasta que cada una disponga de artículo vigente o plantilla oficial.
+
+- Banco activo tras el filtro: 502 preguntas.
+- Preguntas oficiales activas: 139.
+- Preguntas activas sin referencia concreta: 0.
+
 ## Bloque 1: temas 1–5
 
 | Tema | Preguntas | Oficiales | Sin explicación o referencia |
