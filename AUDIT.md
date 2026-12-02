@@ -54,3 +54,7 @@ Las preguntas anteriores se mantienen. La comprobación se realiza contra el tex
 | 23 | Anulación de acto no implica por sí sola indemnización | Correcta | Ley 40/2015, art. 32.1 |
 
 Estas comprobaciones se han realizado sobre las preguntas conservadas tras el saneamiento inicial. Sigue pendiente el cotejo individual del resto de preguntas no oficiales.
+
+## Criterio de contraste
+
+Los documentos de temario ampliado del proyecto se usan para comprobar que cada pregunta pertenece al epígrafe correcto. No sustituyen a la fuente jurídica: contienen fichas de estudio y pautas de autoevaluación, sin el desarrollo normativo necesario para decidir por sí solas la respuesta correcta. La conclusión jurídica se adopta únicamente con el texto vigente de la norma o, cuando corresponda, con la plantilla oficial del examen.
