@@ -171,6 +171,16 @@ Las seis preguntas se han adscrito al tema 29 (contratación) o al 30 (subvencio
 
 No se han detectado respuestas desactualizadas o ambiguas en este tramo. Todas las preguntas ya estaban clasificadas en los temas 7, 11 a 14.
 
+### Vigencia material: actos, procedimiento y recursos
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 19, 20 y 33 a 37 | Conservadas: condición de interesado, asistencia electrónica, silencio, ampliación de plazo y delegación. | Ley 39/2015, arts. 4, 13, 23 y 24.3; Ley 40/2015, art. 9. |
+| 40 a 43 y 45 a 49 | Conservadas: nulidad, notificaciones, convalidación, incidencias, caducidad, ejecución, simplificación y recursos. | Ley 39/2015, arts. 41, 52, 74, 95, 96, 102, 114 y 122. |
+| 38 | **Excluida** (`granada-c1-2025-q38`). Aunque la plantilla oficial marca «compulsa», la Ley 39/2015 vigente utiliza la figura de la **copia auténtica** y no configura la compulsa como la respuesta normativa actual. | Ley 39/2015, art. 27. |
+
+La exclusión no altera el resultado del examen de Granada; aplica el criterio de estudio actualizado y respuesta única que rige el banco de Padul.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
