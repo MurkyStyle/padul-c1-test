@@ -58,3 +58,14 @@ Estas comprobaciones se han realizado sobre las preguntas conservadas tras el sa
 ## Criterio de contraste
 
 Los documentos de temario ampliado del proyecto se usan para comprobar que cada pregunta pertenece al epígrafe correcto. No sustituyen a la fuente jurídica: contienen fichas de estudio y pautas de autoevaluación, sin el desarrollo normativo necesario para decidir por sí solas la respuesta correcta. La conclusión jurídica se adopta únicamente con el texto vigente de la norma o, cuando corresponda, con la plantilla oficial del examen.
+
+## Cotejo documental de preguntas oficiales: Las Gabias 2024 (inicio)
+
+Se ha empezado el cotejo pregunta a pregunta sobre el PDF oficial, que reúne cuestionario y plantilla. En la aplicación hay **12 preguntas activas** de esa fuente (dos más quedaron fuera por el filtro preventivo de referencias débiles).
+
+| Pregunta | Plantilla | Resultado de contraste | Decisión |
+|---:|:---:|---|---|
+| 1 | C | Confirmada: la opción C reproduce el art. 20.1.a CE; la B dice «audiovisual», mientras que el precepto constitucional dice «técnica». | Conservada. |
+| 2 | A | Confirmada frente a la plantilla. El art. 85 ROF exige además fuerza mayor; A es el instrumento formal que aparece en el artículo, no una alternativa autónoma a ese requisito. | Conservada, con explicación corregida para evitar aprendizaje incompleto. |
+
+El criterio de esta tabla es deliberadamente doble: la respuesta de examen se conserva cuando coincide con la plantilla oficial, y la explicación se contrasta con la norma vigente para no enseñar una simplificación que pueda inducir a error en Padul.
