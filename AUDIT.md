@@ -61,11 +61,16 @@ Los documentos de temario ampliado del proyecto se usan para comprobar que cada 
 
 ## Cotejo documental de preguntas oficiales: Las Gabias 2024 (inicio)
 
-Se ha empezado el cotejo pregunta a pregunta sobre el PDF oficial, que reúne cuestionario y plantilla. En la aplicación hay **12 preguntas activas** de esa fuente (dos más quedaron fuera por el filtro preventivo de referencias débiles).
+Se ha empezado el cotejo pregunta a pregunta sobre el PDF oficial, que reúne cuestionario y plantilla. Las **14 preguntas incorporadas** de esta fuente quedan activas: una pregunta oficial con procedencia y plantilla comprobables no se excluye por llevar una referencia interna genérica.
 
 | Pregunta | Plantilla | Resultado de contraste | Decisión |
 |---:|:---:|---|---|
 | 1 | C | Confirmada: la opción C reproduce el art. 20.1.a CE; la B dice «audiovisual», mientras que el precepto constitucional dice «técnica». | Conservada. |
 | 2 | A | Confirmada frente a la plantilla. El art. 85 ROF exige además fuerza mayor; A es el instrumento formal que aparece en el artículo, no una alternativa autónoma a ese requisito. | Conservada, con explicación corregida para evitar aprendizaje incompleto. |
+| 3 a 14 | A, D, B, D, B, B, D, D, A, C, D, B | Las respuestas almacenadas coinciden, en el mismo orden, con la plantilla oficial: cuestiones sobre Windows, procedimiento simplificado, Constitución, Delegados del Gobierno, IVTM, prevención, JavaScript, igualdad, contratación e informes. | Conservadas; se contrastarán después con la norma o documentación técnica vigente por materias. |
 
 El criterio de esta tabla es deliberadamente doble: la respuesta de examen se conserva cuando coincide con la plantilla oficial, y la explicación se contrasta con la norma vigente para no enseñar una simplificación que pueda inducir a error en Padul.
+
+## Ajuste del filtro de seguridad
+
+Las preguntas de práctica sin artículo o referencia concreta siguen excluidas. En cambio, se reactivan las preguntas identificadas como oficiales aunque su campo interno de referencia sea genérico: su cuestionario y plantilla son una fuente verificable de la respuesta. Este cambio recupera las preguntas oficiales pendientes de completar con el enlace jurídico o técnico actual, sin presentar como fiables las preguntas genéricas sin origen.
