@@ -125,3 +125,15 @@ Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vig
 | 27 a 30 | Correctas: promoción y gestión turística delegable, Comisión Especial de Cuentas vinculada al art. 116, inscripción padronal en el municipio donde se reside más tiempo y mínimo de 4.000 habitantes. | LBRL, arts. 13.2, 15, 20.1.e y 27.3. |
 | 67 a 69 | Correctas: el contrato basado en acuerdo marco se perfecciona con la adjudicación, el anuncio de formalización se publica en un máximo de 15 días y el límite indicado de concesión de servicios es 25 años. | LCSP, arts. 29, 36.3 y 154.1. |
 | 70 a 72 | Correctas: concurrencia competitiva de oficio, propuesta por órgano colegiado a través del instructor y subvenciones nominativas como supuesto de concesión directa. | Ley 38/2003, arts. 22 y 23. |
+
+### Vigencia material: Constitución, igualdad, prevención y empleo público
+
+| Preguntas | Resultado | Base de contraste |
+|---|---|---|
+| 1, 2, 4, 6 a 9 | Correctas: asilo, garantías de derechos, unidad jurisdiccional, Delegados del Gobierno, competencias autonómicas y límites reglamentarios. | CE, arts. 13.4, 53.1, 117.5 y 148; Ley 40/2015, art. 72.4; Ley 39/2015, art. 128. |
+| 11 a 13 | Correctas: objeto y carácter mínimo indisponible de la LPRL, e inclusión de la variable sexo. | Ley 31/1995, art. 2; LO 3/2007, art. 20. |
+| 60 | Correcta: la Ley andaluza clasifica al personal empleado público en funcionario de carrera, interino, laboral y eventual. El directivo público profesional se regula como personal al servicio de la Administración, pero no integra esa clasificación del apartado 2. | Ley 5/2023 de Función Pública de Andalucía, art. 12. |
+| 61 | Correcta: definición literal de carrera profesional. | TREBEP, art. 16.2. |
+| 63 | Correcta: el acuerdo de iniciación identifica, entre otros extremos, al instructor. | RD 33/1986, régimen disciplinario. |
+| 65 | Correcta: los titulares de órganos directivos locales se someten al régimen de incompatibilidades de la Ley 53/1984, sin perjuicio de otras normas aplicables. | LBRL, disposición adicional 15.ª; Ley 53/1984. |
+| 66 | Correcta: la separación del servicio solo puede imponerse por faltas muy graves. | RD 33/1986, art. 14. |
