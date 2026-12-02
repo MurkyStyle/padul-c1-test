@@ -116,3 +116,12 @@ Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vig
 | 45 a 51 | Correctas: caducidad y prescripción, ejecución subsidiaria, retorno a tramitación ordinaria, silencio en alzada, vía administrativa y sanción. | Ley 39/2015, arts. 95, 96, 114 y 122; Ley 40/2015, art. 26. |
 | 31 | **Sin respuesta única con el texto vigente.** El art. 38 de la Ley 40/2015 exige identificación del titular y medios para sugerencias y quejas, pero no configura como «contenido mínimo» ninguna de las tres alternativas. | **Excluida** (`granada-c1-2025-q31`). |
 | 38 | Pregunta oficial conservada solo como terminología administrativa; el término «compulsa» no es la denominación central de la Ley 39/2015 actual, que emplea «copia auténtica». | Pendiente de sustitución por una versión actualizada si se usa como práctica normativa. |
+
+### Vigencia material: régimen local, contratación y subvenciones
+
+| Preguntas | Resultado | Base de contraste |
+|---|---|---|
+| 22 a 25 | Correctas: no existe potestad legislativa local; los consejos sectoriales provinciales se regulan por acuerdo plenario; suficiencia financiera y competencia no delegable del Pleno provincial. | Ley 5/2010, de Autonomía Local de Andalucía, arts. 6 y 7; CE, art. 142; LBRL. |
+| 27 a 30 | Correctas: promoción y gestión turística delegable, Comisión Especial de Cuentas vinculada al art. 116, inscripción padronal en el municipio donde se reside más tiempo y mínimo de 4.000 habitantes. | LBRL, arts. 13.2, 15, 20.1.e y 27.3. |
+| 67 a 69 | Correctas: el contrato basado en acuerdo marco se perfecciona con la adjudicación, el anuncio de formalización se publica en un máximo de 15 días y el límite indicado de concesión de servicios es 25 años. | LCSP, arts. 29, 36.3 y 154.1. |
+| 70 a 72 | Correctas: concurrencia competitiva de oficio, propuesta por órgano colegiado a través del instructor y subvenciones nominativas como supuesto de concesión directa. | Ley 38/2003, arts. 22 y 23. |
