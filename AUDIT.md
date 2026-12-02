@@ -173,3 +173,12 @@ Las **23 preguntas** de este bloque se han contrastado con sus referencias norma
 | 2, 11, 14, 17, 20, 26, 31, 33 y 42 | Notificaciones, eficacia, recursos, avocación, motivación, publicación y recusación. | Conservadas. |
 | 10, 15, 19, 29, 35 y 39 | Contratación, subvenciones y responsabilidad patrimonial. | Conservadas. |
 | 21 y 38 | Afectación y régimen de bienes de **patrimonio autonómico andaluz** bajo Ley 4/1986, ajeno al tema de patrimonio de entidades locales de Padul. | **Excluidas** (`junta-c11000-pi-2024-q21` y `junta-c11000-pi-2024-q38`). |
+
+## Cotejo y pertinencia: casos prácticos C1 Junta 2019
+
+| Preguntas | Resultado | Decisión |
+|---:|---|---|
+| 13 a 15 | Buenas prácticas generales de seguridad TIC: cierre de sesión, almacenamiento corporativo y navegación segura. | Conservadas para el tema 40. |
+| 16, supuesto 2.3 y supuesto 2.6 | LibreOffice Impress, AutoFirma y referencias absolutas de Calc. | Conservadas para el tema 39. |
+| 12 | Uso del servicio interno «Consigna» de la Junta de Andalucía para ficheros grandes. | **Excluida**: servicio específico ajeno a Padul (`junta-c11000-2019-s2-s1-q12`). |
+| Supuesto 2.30 | Configuración concreta de «Vacaciones» en WebMail de la Junta. | **Excluida**: herramienta interna específica (`junta-c11000-2019-s2-s2-q30`). |
