@@ -71,6 +71,8 @@ Se ha empezado el cotejo pregunta a pregunta sobre el PDF oficial, que reúne cu
 
 El criterio de esta tabla es deliberadamente doble: la respuesta de examen se conserva cuando coincide con la plantilla oficial, y la explicación se contrasta con la norma vigente para no enseñar una simplificación que pueda inducir a error en Padul.
 
+Tras el contraste de vigencia se han mantenido las 14 respuestas de Las Gabias. Las preguntas 2 y 12, que estaban sin tema asignado, se han adscrito respectivamente a los temas 13 (órganos municipales) y 28 (principios y elementos de la contratación pública). La pregunta 2 conserva una advertencia en su explicación: la resolución del Alcalde es el instrumento que recoge la plantilla, pero el artículo 85 ROF exige además fuerza mayor para celebrar fuera de la sede.
+
 ## Ajuste del filtro de seguridad
 
 Las preguntas de práctica sin artículo o referencia concreta siguen excluidas. En cambio, se reactivan las preguntas identificadas como oficiales aunque su campo interno de referencia sea genérico: su cuestionario y plantilla son una fuente verificable de la respuesta. Este cambio recupera las preguntas oficiales pendientes de completar con el enlace jurídico o técnico actual, sin presentar como fiables las preguntas genéricas sin origen.
