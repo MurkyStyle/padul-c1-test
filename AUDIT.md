@@ -22,3 +22,12 @@ Una pregunta se conserva en el test solo si tiene cuatro opciones, una respuesta
 | 5 | 106 | 3 | 0 |
 
 Pendiente de auditoría sustantiva: contraste individual de la respuesta marcada con el artículo vigente o, para las oficiales, con su plantilla definitiva.
+
+## Comprobaciones sustantivas realizadas
+
+| Tema | Materia | Resultado | Norma vigente contrastada |
+| --- | --- | --- | --- |
+| 14 | Creación de municipios: mínimo de 4.000 habitantes | Correcta | LBRL, art. 13.2 |
+| 13 | Junta de Gobierno Local obligatoria en municipios de más de 5.000 habitantes | Correcta | LBRL, art. 20.1.b |
+
+Las preguntas anteriores se mantienen. La comprobación se realiza contra el texto vigente de la LBRL, incluida su modificación publicada en 2026.
