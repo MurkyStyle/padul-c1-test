@@ -213,6 +213,15 @@ Se han asignado los 17 ítems oficiales que seguían activos sin tema a sus mate
 
 No se han detectado respuestas desactualizadas ni ambiguas en este bloque.
 
+### Vigencia material: Constitución, procedimiento y administración electrónica, C1 Junta 2025
+
+| Preguntas | Resultado | Base de contraste |
+|---:|---|---|
+| 1 a 4, 14 a 16, 18, 22, 29, 31, 34, 35, 42, 44, 57 y 68 | Conservadas: recursos, notificaciones, solicitudes, actos, finalización, recusación y revisión. | Ley 39/2015 y Ley 40/2015, según los preceptos indicados en cada pregunta. |
+| 3, 7, 12, 28, 47, 49 y 66 | Conservadas: Constitución, Estatuto andaluz y Defensor del Pueblo. | CE; Estatuto de Autonomía para Andalucía; LO 3/1981. |
+| 41 | Conservada: consentimiento de menor de más de catorce años. | LOPDGDD, art. 7. |
+| 72 | **Excluida** (`junta-c11000-2025-q72`). La pregunta sobre cookies es válida en su examen de origen, pero no encaja de forma directa en el tema 39 de Padul, limitado a Windows y gestión de archivos. | Criterio de alcance del temario de Padul. |
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
