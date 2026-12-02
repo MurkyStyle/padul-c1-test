@@ -222,6 +222,15 @@ No se han detectado respuestas desactualizadas ni ambiguas en este bloque.
 | 41 | Conservada: consentimiento de menor de más de catorce años. | LOPDGDD, art. 7. |
 | 72 | **Excluida** (`junta-c11000-2025-q72`). La pregunta sobre cookies es válida en su examen de origen, pero no encaja de forma directa en el tema 39 de Padul, limitado a Windows y gestión de archivos. | Criterio de alcance del temario de Padul. |
 
+### Revisión técnica: temas 39 y 40
+
+| Pregunta | Decisión | Motivo |
+|---:|---|---|
+| Las Gabias 3; C2 Junta 64 y 67 | Conservadas en el tema 39. | Explorador de archivos, función del sistema operativo y formatos de archivo son materia directamente relacionada con Windows y gestión de archivos. |
+| C1 Junta 2019, supuesto 2.3 | Reasignada al tema 15. | AutoFirma trata de firma electrónica y administración digital, no de Windows. |
+| Las Gabias 10 | **Excluida** (`las-gabias-c1-2024-q10`). | JavaScript interpretado por navegadores es programación/web, no seguridad informática básica del tema 40. |
+| C1 Junta 2019, supuesto 1.13 a 1.15; C2 Junta 65 y 66 | Conservadas en el tema 40. | Cierre de sesión, copias corporativas, conducta TIC, MFA y ransomware son seguridad informática básica. |
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
