@@ -83,12 +83,14 @@ Se ha contrastado el bloque de diez preguntas incorporadas del cuestionario de A
 |---:|:---:|---|---|
 | 2, 3, 4, 5, 7 | A, A, B, C, C | Competencias CE y elementos, vecino y órganos municipales de LBRL. | Conservadas. |
 | 6 | B | Los bienes patrimoniales son enajenables conforme a su régimen jurídico. | Conservada. |
-| 8 | C | La inscripción en ROLECE o equivalente se exige en el abierto simplificado (LCSP, art. 159.4.a). | Conservada. |
-| 11 | C | Sesiones ordinarias, de periodicidad preestablecida, y extraordinarias; estas pueden ser urgentes (ROF, art. 78). | Conservada. |
+| 8 | C | Sesiones ordinarias, de periodicidad preestablecida, y extraordinarias; estas pueden ser urgentes (ROF, art. 78). | Conservada. |
+| 11 | C | La inscripción en ROLECE o equivalente se exige en el abierto simplificado (LCSP, art. 159.4.a). | Conservada. |
 | 13 | A | El allanamiento o la renuncia no figuran entre las causas del art. 211.1 LCSP. | Conservada. |
 | 14 | B | **No tiene una única opción correcta.** El art. 40.3 LPRL ordena informar tanto a Delegados de Prevención como al empresario; ambas alternativas aparecían separadas. La plantilla marca B. | **Excluida del test.** |
 
 La exclusión no cuestiona que fuera una pregunta real: protege el estudio de Padul frente a una pregunta con doble respuesta materialmente correcta. Queda identificada por `alcala-real-c1-2025-q14` para evitar que reaparezca al regenerar el banco.
+
+Tras el nuevo control, las preguntas 8 y 13 se han adscrito respectivamente a los temas 13 (órganos municipales) y 29 (contratación pública). Antes estaban sin tema y por eso no aparecían al practicar esos bloques; no se ha modificado su contenido ni su respuesta oficial.
 
 ## Cotejo documental de preguntas oficiales: Granada C1 2025
 
