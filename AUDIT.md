@@ -137,3 +137,13 @@ Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vig
 | 63 | Correcta: el acuerdo de iniciación identifica, entre otros extremos, al instructor. | RD 33/1986, régimen disciplinario. |
 | 65 | Correcta: los titulares de órganos directivos locales se someten al régimen de incompatibilidades de la Ley 53/1984, sin perjuicio de otras normas aplicables. | LBRL, disposición adicional 15.ª; Ley 53/1984. |
 | 66 | Correcta: la separación del servicio solo puede imponerse por faltas muy graves. | RD 33/1986, art. 14. |
+
+### Vigencia material: responsabilidad patrimonial y órganos locales
+
+| Preguntas | Resultado | Base de contraste |
+|---|---|---|
+| 52 | Conservada. La carga de acreditar la fuerza mayor corresponde a la Administración cuando la invoca como causa excluyente; la pregunta coincide con la plantilla oficial. | Criterio probatorio de responsabilidad patrimonial; pendiente de añadir referencia jurisprudencial específica. |
+| 53 y 54 | Correctas: actualización al Índice de Garantía de la Competitividad e instrucción aun sin personación del presunto lesionado. | Ley 40/2015, art. 34.2; Ley 39/2015, art. 65.2. |
+| 55 a 57 | Correctas: voto particular, inclusión obligatoria de ruegos y preguntas en sesiones ordinarias y fijación por la Presidencia de la Junta de Gobierno Local. | ROF, arts. 82.4, 97.4 y 112.3. |
+| 58 | Correcta: las ordenanzas fiscales siguen su régimen específico de publicación y entrada en vigor. | TRLRHL, art. 17.4. |
+| 59 | Correcta: los reglamentos no pueden tipificar delitos, faltas ni infracciones administrativas; la reserva de ley gobierna el régimen sancionador. | Ley 40/2015, art. 27. |
