@@ -89,3 +89,16 @@ Se ha contrastado el bloque de diez preguntas incorporadas del cuestionario de A
 | 14 | B | **No tiene una única opción correcta.** El art. 40.3 LPRL ordena informar tanto a Delegados de Prevención como al empresario; ambas alternativas aparecían separadas. La plantilla marca B. | **Excluida del test.** |
 
 La exclusión no cuestiona que fuera una pregunta real: protege el estudio de Padul frente a una pregunta con doble respuesta materialmente correcta. Queda identificada por `alcala-real-c1-2025-q14` para evitar que reaparezca al regenerar el banco.
+
+## Cotejo documental de preguntas oficiales: Granada C1 2025
+
+Se ha cotejado el cuestionario oficial de 8 plazas de Administrativo/a C1 del Ayuntamiento de Granada con la plantilla correctora publicada por el propio Ayuntamiento. Las **57 preguntas de Granada incorporadas en la aplicación** coinciden con la plantilla, incluidas las preguntas de materias comunes, régimen local, procedimiento, empleo público, contratación y subvenciones.
+
+| Tramo de preguntas incorporadas | Respuestas contrastadas | Resultado |
+|---|---|---|
+| 1, 2, 4, 6 a 9, 11 a 13, 19, 20 | C, C, C, B, C, B, B, B, A, C, B, A | Coinciden con plantilla. |
+| 22 a 25, 27 a 31, 33, 34, 36 a 43 | A, A, C, B, C, B, C, B, A, B, B, B, B, A, A, C, C, A, C | Coinciden con plantilla. |
+| 45 a 61 | C, B, A, C, C, C, B, A, B, C, B, B, C, C, A, A, A | Coinciden con plantilla. |
+| 63, 65 a 72 | C, B, A, A, C, A, A, A, B | Coinciden con plantilla. |
+
+La coincidencia anterior verifica la **respuesta oficial del examen**. La auditoría jurídica de vigencia se aplica después por materias: no se asume que una plantilla de 2025 convierta automáticamente en actual una regla que haya podido modificarse. Se priorizarán para ese contraste individual las cuestiones que citan Ley 39/2015, Ley 40/2015, LBRL, LCSP, empleo público y haciendas locales.
