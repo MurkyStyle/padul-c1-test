@@ -8,7 +8,7 @@ Como control de formato, el tema 39 incorpora la pregunta `ia-windows-substantiv
 
 ## Ayuntamiento de Málaga · Administrativo de Administración General C1 · 22/03/2025
 
-El Ayuntamiento publicó en un único expediente el cuestionario del primer ejercicio y la plantilla de respuestas. Se han incorporado 14 preguntas compatibles con Padul, conservando las cuatro alternativas originales y respuestas cotejadas con la plantilla: 1-C, 2-C, 3-A, 4-C, 5-D, 6-B, 7-B, 8-B, 9-C, 10-C, 15-C, 16-A, 17-C y 18-C. La pregunta 19 se ha excluido porque la plantilla oficial marca una cifra que requiere contraste específico con la redacción vigente de la LBRL antes de usarla como práctica actual.
+El Ayuntamiento publicó en un único expediente el cuestionario del primer ejercicio y la plantilla de respuestas. Se han incorporado 28 preguntas compatibles con Padul, conservando las cuatro alternativas originales y respuestas cotejadas con la plantilla. La pregunta 19 se ha excluido porque la plantilla oficial marca una cifra que requiere contraste específico con la redacción vigente de la LBRL antes de usarla como práctica actual.
 
 ## Ayuntamiento de Armilla · Administrativo de Personal · 21/02/2024
 
