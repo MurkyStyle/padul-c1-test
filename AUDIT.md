@@ -319,6 +319,10 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 | Windows y seguridad (64 a 67) | Sistema operativo, autenticación multifactor, ransomware y formatos de imagen: encajan en los temas 39 y 40. | Conservadas. |
 | 33 a 38 | Presupuesto y ejecución presupuestaria **de la Junta de Andalucía**, no de entidades locales. | **Excluidas** (`junta-c21000-2025-q33` a `q38`). |
 
+## Cotejo inicial: INAP C1 AGE promoción interna convocatoria 2025, modelo A
+
+Cuestionario y plantilla definitiva del INAP procesados mediante OCR. Se incorporan 18 preguntas oficiales con respuestas contrastadas: 1-B, 2-C, 3-D, 4-A, 5-D, 7-A, 8-B, 10-A, 11-D, 13-A, 14-A, 15-B, 16-D, 17-A, 19-A, 20-D, 25-B y 26-D. Se excluye de momento la normativa presupuestaria y de personal exclusiva de la AGE.
+
 ## Cotejo inicial: INAP C1 AGE promoción interna OEP 2018
 
 Cuestionario y plantilla definitiva oficiales descargados y procesados mediante OCR. El bloque completo añade 25 preguntas compatibles con Padul, con respuestas verificadas 1-C, 2-C, 3-D, 5-B, 6-C, 7-D, 8-B, 10-D, 11-A, 12-C, 13-C, 14-D, 15-C, 16-D, 18-C, 20-B, 21-A, 24-B, 25-B, 42-A, 43-C, 45-C, 47-C, reserva 1-B y reserva 5-D. Se excluyen la 4 por ser organización estatal específica, la 9 por centrarse en jurisdicción contencioso-administrativa fuera del nivel de detalle del temario local, y las preguntas de presupuestos estatales sin traslación local directa.
