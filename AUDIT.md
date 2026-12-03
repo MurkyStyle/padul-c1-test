@@ -321,7 +321,7 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 
 ## Cotejo inicial: INAP C1 AGE promoción interna convocatoria 2025, modelo A
 
-Cuestionario y plantilla definitiva del INAP procesados mediante OCR. Se incorporan 18 preguntas oficiales con respuestas contrastadas: 1-B, 2-C, 3-D, 4-A, 5-D, 7-A, 8-B, 10-A, 11-D, 13-A, 14-A, 15-B, 16-D, 17-A, 19-A, 20-D, 25-B y 26-D. Se excluye de momento la normativa presupuestaria y de personal exclusiva de la AGE.
+Cuestionario y plantilla definitiva del INAP procesados mediante OCR. Se incorporan 26 preguntas oficiales con respuestas contrastadas: 1-B, 2-C, 3-D, 4-A, 5-D, 7-A, 8-B, 10-A, 11-D, 13-A, 14-A, 15-B, 16-D, 17-A, 19-A, 20-D, 25-B, 26-D, 27-A, 28-C, 29-A, 33-A, 34-D, 35-D, 40-C y 41-C. Se mantienen fuera las materias exclusivas de la Administración General del Estado que no tienen traslación directa al temario local de Padul.
 
 ## Cotejo inicial: INAP C1 AGE promoción interna OEP 2018
 
