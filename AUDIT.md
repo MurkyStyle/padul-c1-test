@@ -6,7 +6,7 @@ Todos los temas disponen ahora de un mínimo de 60 preguntas activas. Para no at
 
 ## Criterio de publicación
 
-Una pregunta se conserva en el test solo si tiene cuatro opciones, una respuesta marcada válida, explicación y referencia normativa o procedencia oficial. Las preguntas genéricas sin una respuesta verificable se excluyen de la aplicación.
+Una pregunta se conserva en el test solo si mantiene las alternativas publicadas por su fuente oficial —tres o cuatro, según el cuestionario—, una respuesta marcada válida, explicación y referencia normativa o procedencia oficial. Las preguntas de práctica IA tienen siempre cuatro alternativas. Las preguntas genéricas sin una respuesta verificable se excluyen de la aplicación.
 
 ## Saneamiento inicial — 2 de diciembre de 2026
 
