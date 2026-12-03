@@ -2,6 +2,8 @@
 
 No responder con frases como “sigo”, “continúo” o “el siguiente bloque” sin haber realizado trabajo material en el mismo turno.
 
+Las preguntas generadas por IA deben evaluar conocimiento efectivo del temario: una regla, concepto, órgano, plazo, efecto jurídico o procedimiento concreto. Deben tener alternativas plausibles, relacionadas entre sí, y una sola respuesta correcta. Quedan prohibidas las preguntas de clasificación del tipo «¿en qué tema entra?» o «¿qué tema debes consultar?».
+
 Antes de informar de un avance o una finalización, comprobar siempre que:
 
 1. Las preguntas solicitadas se han añadido realmente al banco.
