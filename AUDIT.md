@@ -4,6 +4,8 @@
 
 Se ha retirado del banco activo la generación automática que preguntaba qué tema debía consultarse para una materia. Ese formato no evalúa conocimiento y no se utilizará como práctica. Las preguntas IA que permanezcan activas deben plantear un dato, regla, plazo, órgano, procedimiento o efecto jurídico/técnico concreto, con una sola respuesta correcta y distractores relacionados.
 
+Como control de formato, el tema 39 incorpora la pregunta `ia-windows-substantive-001`: trata el efecto ordinario de la tecla Supr sobre un archivo local y contiene cuatro consecuencias técnicas alternativas, de las que solo la Papelera de reciclaje es correcta.
+
 ## Ayuntamiento de Málaga · Administrativo de Administración General C1 · 22/03/2025
 
 El Ayuntamiento publicó en un único expediente el cuestionario del primer ejercicio y la plantilla de respuestas. Se han incorporado las cinco primeras preguntas, de Constitución y Gobierno, con las cuatro alternativas originales y respuestas cotejadas con la plantilla (1-C, 2-C, 3-A, 4-C y 5-D). El resto del cuestionario queda inventariado para clasificación por equivalencia con los temas de Padul.
