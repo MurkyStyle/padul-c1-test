@@ -319,6 +319,12 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 | Windows y seguridad (64 a 67) | Sistema operativo, autenticación multifactor, ransomware y formatos de imagen: encajan en los temas 39 y 40. | Conservadas. |
 | 33 a 38 | Presupuesto y ejecución presupuestaria **de la Junta de Andalucía**, no de entidades locales. | **Excluidas** (`junta-c21000-2025-q33` a `q38`). |
 
+## Cotejo completo: INAP C1 AGE promoción interna 2024, modelo A
+
+Se ha procesado el cuestionario con OCR y se ha cotejado cada pregunta incorporada con la plantilla definitiva oficial. Se han añadido **29 preguntas oficiales** de materias coincidentes con el temario de Padul: procedimiento, notificaciones, recursos, contratación, igualdad, protección de datos, empleo público, disciplina y presupuesto local. Las preguntas exclusivas de la organización, personal, nómina, transparencia estatal y presupuesto de la Administración General del Estado se han descartado.
+
+Las respuestas incorporadas se corresponden con la plantilla definitiva: 1-C, 2-B, 3-A, 4-B, 5-D, 7-B, 8-D, 9-A, 10-B, 11-D, 14-A, 19-D, 20-A, 21-C, 22-B, 23-C, 24-C, 25-C, 27-D, 28-C, 29-A, 32-D, 35-D, 36-B, 38-A, 50-D; y reservas 1-A, 2-C y 4-A. La pregunta 13, anulada por la plantilla, no se ha incorporado.
+
 ## Cotejo completo: AEPD, examen modelo DPD 2024
 
 Se han revisado las **20 preguntas oficiales** incorporadas del examen modelo de la Agencia Española de Protección de Datos (preguntas 1 a 16, 18 a 20 y 22). Se ha comprobado la correspondencia entre el enunciado, la respuesta guardada y el examen oficial, y se han contrastado los conceptos con el RGPD y la LOPDGDD vigentes. No se ha detectado ninguna respuesta múltiple, anulada o incompatible con el temario de Padul.
