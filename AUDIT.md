@@ -1,5 +1,9 @@
 # Auditoría de preguntas
 
+## Ayuntamiento de Málaga · Administrativo de Administración General C1 · 22/03/2025
+
+El Ayuntamiento publicó en un único expediente el cuestionario del primer ejercicio y la plantilla de respuestas. Se han incorporado las cinco primeras preguntas, de Constitución y Gobierno, con las cuatro alternativas originales y respuestas cotejadas con la plantilla (1-C, 2-C, 3-A, 4-C y 5-D). El resto del cuestionario queda inventariado para clasificación por equivalencia con los temas de Padul.
+
 ## Ayuntamiento de Armilla · Administrativo de Personal · 21/02/2024
 
 Se ha localizado un PDF municipal que contiene conjuntamente el cuestionario y su plantilla de soluciones. Se han añadido 19 preguntas de materias comunes de Padul, conservando las tres alternativas originales y la respuesta marcada en la plantilla. Se han descartado las preguntas dedicadas exclusivamente al Plan de Igualdad interno de Armilla por no pertenecer al temario de Padul.
