@@ -325,7 +325,7 @@ Cuestionario y plantilla definitiva del INAP procesados mediante OCR. Se incorpo
 
 ## Cotejo adicional: INAP C1 AGE ingreso libre convocatoria 2025, modelo A
 
-Se incorporan ocho preguntas oficiales no duplicadas, comprobadas con el cuestionario y plantilla definitiva: 9-A, 22-B, 28-B, 36-B, 37-A, 41-A, 44-D y 46-A. Cubren organización territorial, responsabilidad patrimonial, empleo público, control externo y Windows. Las preguntas 42, 43, 45 y 47 ya estaban incluidas en el banco y por ello no se duplican.
+Se incorporan once preguntas oficiales no duplicadas, comprobadas con el cuestionario y plantilla definitiva: 9-A, 22-B, 28-B, 36-B, 37-A, 41-A, 44-D, 46-A, 48-B, 67-D y 68-C. Cubren organización territorial, responsabilidad patrimonial, empleo público, control externo, Windows y seguridad informática. Las preguntas 42, 43, 45 y 47 ya estaban incluidas en el banco y por ello no se duplican.
 
 ## Cotejo inicial: INAP C1 AGE promoción interna OEP 2018
 
