@@ -272,6 +272,8 @@ La fuente mantiene enlace directo al cuestionario y a la plantilla en `SOURCES.m
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
 
+Ampliación posterior cotejada con la plantilla definitiva: se incorporan las preguntas 27-B, 31-B, 34-B y 40-A, sobre transparencia local, medidas provisionales, renuncia y perfil de contratante.
+
 | Pregunta | Resultado | Decisión |
 |---:|---|---|
 | 1, 2, 4, 13 a 16, 18, 22, 28, 29, 31, 34, 35, 42, 44, 50, 52, 57 y 68 | Procedimiento, actos, responsabilidad y recursos: respuestas conformes con Ley 39/2015 o Ley 40/2015 vigentes. | Conservadas. |
@@ -325,7 +327,7 @@ Cuestionario y plantilla definitiva del INAP procesados mediante OCR. Se incorpo
 
 ## Cotejo adicional: INAP C1 AGE ingreso libre convocatoria 2025, modelo A
 
-Se incorporan diecinueve preguntas oficiales no duplicadas, comprobadas con el cuestionario y plantilla definitiva: 9-A, 22-B, 28-B, 36-B, 37-A, 41-A, 44-D, 46-A, 48-B, 67-D, 68-C; y del supuesto I, 4-B, 17-C, 18-C y 19-D; y del supuesto II, 6-A, 14-C, 15-B y 17-B. Cubren organización territorial, responsabilidad patrimonial, empleo público, control externo, Windows, seguridad informática, convenios, contratación e igualdad. Las preguntas 42, 43, 45 y 47 ya estaban incluidas en el banco y por ello no se duplican.
+Se incorporan veinte preguntas oficiales no duplicadas, comprobadas con el cuestionario y plantilla definitiva: 9-A, 22-B, 28-B, 36-B, 37-A, 40-C, 41-A, 44-D, 46-A, 48-B, 67-D, 68-C; y del supuesto I, 4-B, 17-C, 18-C y 19-D; y del supuesto II, 6-A, 14-C, 15-B y 17-B. Cubren organización territorial, responsabilidad patrimonial, empleo público, control externo, Windows, seguridad informática, convenios, contratación, subvenciones e igualdad. Las preguntas 42, 43, 45 y 47 ya estaban incluidas en el banco y por ello no se duplican.
 
 ## Cotejo inicial: INAP C1 AGE promoción interna OEP 2018
 
