@@ -13,4 +13,6 @@ Antes de informar de un avance o una finalización, comprobar siempre que:
 3. El recuento del tema alcanza el objetivo indicado.
 4. Los cambios están publicados en `main` en GitHub.
 
+Regla imperativa antes de cada respuesta al usuario: revisar si en este turno se ha realizado la tarea solicitada de forma material. Si no se ha realizado, no responder con una promesa, un estado, una disculpa ni una frase de continuidad; continuar trabajando hasta completar una unidad verificable. Solo entonces informar del resultado comprobado.
+
 Si una ampliación falla, corregirla y validarla antes de responder al usuario. No presentar una comprobación o un plan como si fuera trabajo completado.
