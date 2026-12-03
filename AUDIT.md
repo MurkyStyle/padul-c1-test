@@ -319,6 +319,10 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 | Windows y seguridad (64 a 67) | Sistema operativo, autenticación multifactor, ransomware y formatos de imagen: encajan en los temas 39 y 40. | Conservadas. |
 | 33 a 38 | Presupuesto y ejecución presupuestaria **de la Junta de Andalucía**, no de entidades locales. | **Excluidas** (`junta-c21000-2025-q33` a `q38`). |
 
+## Cotejo inicial: Ayuntamiento de Alcalá la Real, Administrativo/a C1 2025
+
+Se ha descargado el cuestionario municipal y su plantilla definitiva oficial. El primer tramo añadido consta de 12 preguntas con respuestas contrastadas: 1-B, 2-A, 3-A, 4-B, 5-C, 6-B, 7-C, 8-C, 9-C, 10-D, 11-B y 12-A. Se clasifican en Constitución, organización territorial, municipio, padrón, patrimonio local y contratación.
+
 ## Cotejo completo: Ayuntamiento de Las Gabias, Administrativo/a C1 2024
 
 Se ha leído el cuestionario y la tabla de soluciones oficiales incluidos en el mismo PDF mediante OCR e inspección visual. Se incorporan 26 preguntas oficiales locales: régimen municipal y provincial, padrón, haciendas e impuestos locales, bienes, subvenciones, contratación, procedimiento y administración electrónica. Las respuestas guardadas se corresponden con la plantilla: 1-D, 2-B, 3-A, 4-D, 5-B, 6-D, 7-B, 8-B, 9-D, 14-B, 17-A, 18-D, 21-A, 22-A, 23-C, 24-B, 25-D, 26-C, 28-D, 29-A, 30-D, 31-B, 33-D, 34-C, 36-D, 37-A y 38-C.
