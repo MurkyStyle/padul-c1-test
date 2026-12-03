@@ -323,6 +323,10 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 
 Cuestionario y plantilla definitiva del INAP procesados mediante OCR. Se incorporan 46 preguntas oficiales con respuestas contrastadas: 1-B, 2-C, 3-D, 4-A, 5-D, 7-A, 8-B, 10-A, 11-D, 13-A, 14-A, 15-B, 16-D, 17-A, 19-A, 20-D, 25-B, 26-D, 27-A, 28-C, 29-A, 33-A, 34-D, 35-D, 40-C y 41-C; y, del supuesto I, 1-B, 2-B, 3-D, 4-A, 5-A, 10-A, 13-D y 14-C; y, del supuesto II, 1-C, 2-D, 3-A, 4-B, 5-B, 10-B, 15-A, 17-A, 18-C, reserva 1-B, reserva 2-B y reserva 5-B. Se mantienen fuera las materias exclusivas de la Administración General del Estado que no tienen traslación directa al temario local de Padul.
 
+## Cotejo adicional: INAP C1 AGE ingreso libre convocatoria 2025, modelo A
+
+Se incorporan tres preguntas oficiales no duplicadas, comprobadas con el cuestionario y plantilla definitiva: 9-A, 22-B y 28-B. Cubren organización territorial, responsabilidad patrimonial y situaciones administrativas del personal funcionario.
+
 ## Cotejo inicial: INAP C1 AGE promoción interna OEP 2018
 
 Cuestionario y plantilla definitiva oficiales descargados y procesados mediante OCR. El bloque completo añade 25 preguntas compatibles con Padul, con respuestas verificadas 1-C, 2-C, 3-D, 5-B, 6-C, 7-D, 8-B, 10-D, 11-A, 12-C, 13-C, 14-D, 15-C, 16-D, 18-C, 20-B, 21-A, 24-B, 25-B, 42-A, 43-C, 45-C, 47-C, reserva 1-B y reserva 5-D. Se excluyen la 4 por ser organización estatal específica, la 9 por centrarse en jurisdicción contencioso-administrativa fuera del nivel de detalle del temario local, y las preguntas de presupuestos estatales sin traslación local directa.
