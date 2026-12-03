@@ -321,7 +321,7 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 
 ## Cotejo inicial: Ayuntamiento de Alcalá la Real, Administrativo/a C1 2025
 
-Se ha descargado el cuestionario municipal y su plantilla definitiva oficial. Se han incorporado 30 preguntas con respuestas contrastadas: 1-B, 2-A, 3-A, 4-B, 5-C, 6-B, 7-C, 8-C, 9-C, 10-D, 11-B, 12-A, 13-A, 15-B, 16-B, 18-B, 19-A, 20-B, 21-C, 23-B, 24-C, 25-A, 26-A, 27-C, 28-A, 29-A, 30-C, 31-B, 33-A y 34-D. Las preguntas 14 y 17 están anuladas en plantilla y no se incorporan. Se clasifican en Constitución, administración local, empleo público, patrimonio, contratación, haciendas locales, procedimiento, administración electrónica y transparencia.
+Se ha descargado el cuestionario municipal y su plantilla definitiva oficial. Se han incorporado 46 preguntas con respuestas contrastadas: 1-B, 2-A, 3-A, 4-B, 5-C, 6-B, 7-C, 8-C, 9-C, 10-D, 11-B, 12-A, 13-A, 15-B, 16-B, 18-B, 19-A, 20-B, 21-C, 23-B, 24-C, 25-A, 26-A, 27-C, 28-A, 29-A, 30-C, 31-B, 33-A, 34-D, 35-B, 36-D, 38-A, 39-D, 40-A, 41-C, 42-B, 43-A, 44-B, 45-C, 46-D, 47-B, 48-B, 49-B, 50-A y reserva 51-D. Las preguntas 14 y 17 están anuladas en plantilla y no se incorporan; la reserva 52 se descarta por contradicción entre su respuesta oficial y el límite vigente del TRLRHL. Se clasifican en Constitución, administración local, empleo público, patrimonio, contratación, haciendas locales, procedimiento, administración electrónica y transparencia.
 
 ## Cotejo completo: Ayuntamiento de Las Gabias, Administrativo/a C1 2024
 
