@@ -321,7 +321,7 @@ Se conservan las preguntas compatibles con los temas 39 y 40: funcionamiento gen
 
 ## Cotejo inicial: INAP C1 AGE promoción interna OEP 2018
 
-Cuestionario y plantilla definitiva oficiales descargados y procesados mediante OCR. El primer tramo añade 8 preguntas compatibles con Padul, con respuestas verificadas 1-C, 2-C, 3-D, 5-B, 6-C, 7-D, 8-B y 10-D. Se excluye la pregunta 4 por ser organización estatal específica y la 9 por centrarse en jurisdicción contencioso-administrativa fuera del nivel de detalle del temario local.
+Cuestionario y plantilla definitiva oficiales descargados y procesados mediante OCR. Los dos primeros tramos añaden 19 preguntas compatibles con Padul, con respuestas verificadas 1-C, 2-C, 3-D, 5-B, 6-C, 7-D, 8-B, 10-D, 11-A, 12-C, 13-C, 14-D, 15-C, 16-D, 18-C, 20-B, 21-A, 24-B y 25-B. Se excluyen la 4 por ser organización estatal específica, la 9 por centrarse en jurisdicción contencioso-administrativa fuera del nivel de detalle del temario local, y las preguntas de presupuestos estatales sin traslación local directa.
 
 ## Cotejo inicial: Ayuntamiento de Alcalá la Real, Administrativo/a C1 2025
 
