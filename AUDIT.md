@@ -262,6 +262,12 @@ Se incorporan 28 preguntas activas cotejadas con la plantilla definitiva: Consti
 
 Se excluyen las preguntas anuladas 35, 53 y 58, el bloque de Word/Excel/Access/Outlook y materias de estructura o gestión exclusiva de la Administración General del Estado. También se descarta la pregunta sobre las reformas constitucionales, pues su respuesta ha quedado superada tras la reforma de 2024.
 
+### Cotejo y pertinencia: INAP C1 AGE, modelo A OEP 2018 (ejercicio 2019)
+
+El cuestionario original está escaneado; se ha procesado mediante OCR y cada respuesta se ha cotejado con la **plantilla definitiva oficial**. Se incorporan 26 preguntas activas identificadas como `inap-advo-l-2018-a-*`, relativas a Constitución, régimen local, procedimiento, archivo y administración electrónica, protección de datos, contratación, subvenciones, empleo público, disciplina y transparencia.
+
+La fuente mantiene enlace directo al cuestionario y a la plantilla en `SOURCES.md`. Se excluyen cuestiones específicas de organización de la AGE, presupuestos estatales, informática/ofimática no incluida en Padul y cualquier texto OCR que no permitiese una transcripción inequívoca.
+
 ## Cotejo y pertinencia: Junta de Andalucía C1.1000 libre 2025
 
 Se ha inventariado el bloque de **40 preguntas oficiales** procedente del Cuerpo Administrativo de la Junta. Las preguntas con referencia estatal coincidente se han contrastado con su texto vigente: procedimiento y recursos (arts. 15, 36, 39, 40, 56, 66, 67, 81, 84, 91, 94, 108, 112, 115, 117, 122 y 125 de la Ley 39/2015), régimen de órganos (Ley 40/2015), Constitución, contratación y protección de datos. Las respuestas conservadas son conformes con dichos preceptos.
