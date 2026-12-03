@@ -252,7 +252,7 @@ Se excluyen de este bloque las preguntas de Office 365, bases de datos, Excel, O
 
 ### Cotejo y pertinencia: INAP C1 AGE, OEP 2021-2022 (ejercicio 2023)
 
-Se ha cotejado el cuestionario con la **plantilla definitiva** y se han incorporado 31 preguntas compatibles: régimen local, Constitución, procedimiento, igualdad, contratación, empleo público, protección de datos, administración digital, Windows y seguridad informática. La trazabilidad se conserva mediante el prefijo `inap-advo-l-2023-*`.
+Se ha cotejado el cuestionario con la **plantilla definitiva** y se han incorporado 32 preguntas compatibles: régimen local, Constitución, procedimiento, igualdad, contratación, empleo público, protección de datos, administración digital, Windows y seguridad informática. La trazabilidad se conserva mediante el prefijo `inap-advo-l-2023-*`.
 
 No se incorporan las preguntas anuladas (41, 55, 57 y 63), las de Office/Access/Excel/Outlook ni cuestiones de organización exclusiva de la Administración General del Estado. La pregunta 26 se excluye también por haber quedado desactualizada tras la reforma constitucional de 2024.
 
@@ -333,7 +333,7 @@ Cuestionario y plantilla definitiva oficiales descargados y procesados mediante 
 
 ## Cotejo inicial: Ayuntamiento de Alcalá la Real, Administrativo/a C1 2025
 
-Se ha descargado el cuestionario municipal y su plantilla definitiva oficial. Se han incorporado 46 preguntas con respuestas contrastadas: 1-B, 2-A, 3-A, 4-B, 5-C, 6-B, 7-C, 8-C, 9-C, 10-D, 11-B, 12-A, 13-A, 15-B, 16-B, 18-B, 19-A, 20-B, 21-C, 23-B, 24-C, 25-A, 26-A, 27-C, 28-A, 29-A, 30-C, 31-B, 33-A, 34-D, 35-B, 36-D, 38-A, 39-D, 40-A, 41-C, 42-B, 43-A, 44-B, 45-C, 46-D, 47-B, 48-B, 49-B, 50-A y reserva 51-D. Las preguntas 14 y 17 están anuladas en plantilla y no se incorporan; la reserva 52 se descarta por contradicción entre su respuesta oficial y el límite vigente del TRLRHL. Se clasifican en Constitución, administración local, empleo público, patrimonio, contratación, haciendas locales, procedimiento, administración electrónica y transparencia.
+Se ha descargado el cuestionario municipal y su plantilla definitiva oficial. Se han incorporado 47 preguntas con respuestas contrastadas: 1-B, 2-A, 3-A, 4-B, 5-C, 6-B, 7-C, 8-C, 9-C, 10-D, 11-B, 12-A, 13-A, 15-B, 16-B, 18-B, 19-A, 20-B, 21-C, 22-B, 23-B, 24-C, 25-A, 26-A, 27-C, 28-A, 29-A, 30-C, 31-B, 33-A, 34-D, 35-B, 36-D, 38-A, 39-D, 40-A, 41-C, 42-B, 43-A, 44-B, 45-C, 46-D, 47-B, 48-B, 49-B, 50-A y reserva 51-D. Las preguntas 14 y 17 están anuladas en plantilla y no se incorporan; la reserva 52 se descarta por contradicción entre su respuesta oficial y el límite vigente del TRLRHL. Se clasifican en Constitución, administración local, empleo público, patrimonio, contratación, haciendas locales, procedimiento, administración electrónica y transparencia.
 
 ## Cotejo completo: Ayuntamiento de Las Gabias, Administrativo/a C1 2024
 
