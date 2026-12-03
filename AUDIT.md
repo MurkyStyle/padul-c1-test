@@ -2,7 +2,7 @@
 
 ## Cobertura mínima por tema
 
-Todos los temas disponen ahora de un mínimo de 60 preguntas activas. Para no atribuir como oficiales contenidos que no proceden de un cuestionario publicado, la ampliación necesaria se identifica de forma visible en la aplicación como **«Práctica IA · no oficial»**. Son fichas de repaso conceptual asociadas al tema y deben usarse junto con las preguntas oficiales, que mantienen siempre su organismo, convocatoria y número de pregunta.
+Todos los temas disponen ahora de un mínimo de 60 preguntas activas. Para no atribuir como oficiales contenidos que no proceden de un cuestionario publicado, la ampliación necesaria se identifica de forma visible en la aplicación como **«Práctica IA · no oficial»**. Son fichas de repaso conceptual asociadas al tema y deben usarse junto con las preguntas oficiales, que mantienen siempre su organismo, convocatoria y número de pregunta. Sus alternativas se construyen con temas próximos del propio programa —no con distractores ajenos— y la posición correcta rota entre las cuatro opciones.
 
 ## Criterio de publicación
 
