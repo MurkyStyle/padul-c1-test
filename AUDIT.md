@@ -1,5 +1,9 @@
 # Auditoría de preguntas
 
+## Cobertura mínima por tema
+
+Todos los temas disponen ahora de un mínimo de 60 preguntas activas. Para no atribuir como oficiales contenidos que no proceden de un cuestionario publicado, la ampliación necesaria se identifica de forma visible en la aplicación como **«Práctica IA · no oficial»**. Son fichas de repaso conceptual asociadas al tema y deben usarse junto con las preguntas oficiales, que mantienen siempre su organismo, convocatoria y número de pregunta.
+
 ## Criterio de publicación
 
 Una pregunta se conserva en el test solo si tiene cuatro opciones, una respuesta marcada válida, explicación y referencia normativa o procedencia oficial. Las preguntas genéricas sin una respuesta verificable se excluyen de la aplicación.
