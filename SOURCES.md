@@ -27,6 +27,10 @@ La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C
 | Materias comunes; ofimática | Andalucía · C2 | Junta de Andalucía, C2.1000 Cuerpo de Auxiliares Administrativos, ejercicio único | 16/03/2025 | [Cuestionario oficial](https://www.juntadeandalucia.es/sites/default/files/2025-03/C2.1000_Cuestionario.pdf) | [Plantilla definitiva oficial](https://portalempleopublico.juntadeandalucia.es/sites/default/files/proceso_selectivo/cuertionarios_plantillas/C2.1000_Plantilla%28F%29_0.pdf) |
 | Materias comunes; protección de datos | Estatal · certificación profesional | AEPD, examen modelo del Esquema de Certificación de Delegados de Protección de Datos | 01/09/2024 | [Examen oficial](https://www.aepd.es/documento/examen-esquema-certificacion-aepd-dpd.pdf) | [Plantilla oficial](https://www.aepd.es/documento/plantilla-esquema-certificacion-aepd-dpd.xlsx) |
 
+**Benissanó 2024:** la [resolución definitiva del tribunal](https://ajuntamentbenissano.es/wp-content/uploads/2024/12/Anuncio-calificaciones-definitivas-1er-ejercicio-TEST.pdf) anuló las preguntas 14, 18 y 30 porque admitían más de una respuesta correcta; las sustituyó por las reservas 1, 2 y 3. La plantilla publicada antes de esa resolución no debe utilizarse sin esta corrección. La [página municipal del proceso](https://ajuntamentbenissano.es/es/oep/) enlaza la plantilla y las calificaciones, pero no el cuestionario con enunciados y opciones. No se han incorporado preguntas de esta prueba al banco.
+
+**Almansa 2024:** las [bases oficiales](https://almansa.es/wp-content/uploads/2024/11/BOP-71-24-P-24-Bases-convocatoria-cuatro-Administrativo-a.pdf) describen 40 preguntas y 5 de reserva; la web municipal ofrece la plantilla definitiva, pero aún no se ha localizado el cuestionario. No se han incorporado preguntas de esta prueba al banco.
+
 ## Criterio de admisión
 
 Una pregunta se incorpora solo si se puede asociar a un tema de Padul y existe una respuesta oficial verificable. Se excluirán preguntas anuladas (por ejemplo, la 17 de Alcalá la Real), rectificadas sin plantilla definitiva y preguntas específicas de normativa ajena al temario de Padul.
