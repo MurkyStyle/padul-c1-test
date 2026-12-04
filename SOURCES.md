@@ -51,6 +51,8 @@ La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C
 
 ## Criterio de admisión
 
+**Ampliación de los temas 24, 31 y 32 (diciembre de 2026):** 42 preguntas de práctica, identificadas como «Práctica IA · no oficial». Las del tema 24 se han contrastado con el [Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales](https://www.boe.es/buscar/act.php?id=BOE-A-1986-33252) y la [Ley 7/1985](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392); las de los temas 31 y 32 con el [texto refundido de la Ley Reguladora de las Haciendas Locales](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214). Cada pregunta remite al artículo aplicado. No se atribuyen a ningún examen oficial.
+
 Una pregunta se incorpora solo si se puede asociar a un tema de Padul y existe una respuesta oficial verificable. Se excluirán preguntas anuladas (por ejemplo, la 17 de Alcalá la Real), rectificadas sin plantilla definitiva y preguntas específicas de normativa ajena al temario de Padul.
 
 Cada pregunta oficial deberá ajustarse a [`OFFICIAL_QUESTION_SCHEMA.json`](OFFICIAL_QUESTION_SCHEMA.json): organismo, proceso, fecha, número de pregunta, enlace al cuestionario y enlace a su plantilla. Así se podrá retirar una pregunta si una resolución posterior la anula o cambia su respuesta.
