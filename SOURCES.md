@@ -47,6 +47,8 @@ La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C
 
 **Práctica no oficial del tema 40:** preguntas redactadas a partir de las guías de [copias de seguridad](https://www.incibe.es/sites/default/files/contenidos/guias/guia-copias-de-seguridad.pdf), [phishing](https://www.incibe.es/sites/default/files/docs/phishing.pdf) y [buenas prácticas informáticas](https://www.incibe.es/sites/default/files/contenidos/dosieres/buenas-practicas-area-informatica/checklist-buenas-practicas.pdf) de INCIBE. Se identifican como «Práctica IA · no oficial».
 
+**Ampliación de los temas 36 y 40:** se añadieron 20 preguntas de práctica sobre servicios locales contrastadas con el [texto consolidado de la Ley andaluza 5/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-11491), arts. 26 a 43, y 10 de seguridad informática basadas en el [glosario de ciberseguridad de INCIBE](https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_2021.pdf), sus [técnicas de ingeniería social](https://www.incibe.es/sites/default/files/docs/c14_pdf_infografia-tecnicas-ingenieria-social.pdf) y su [guía de protección física de equipos](https://www.incibe.es/sites/default/files/2023-11/INCIBE-CERT_GUIA_DEFENSA_DE_ENDPOINTS_EN_SCI_2023_v1.1.pdf). Todas aparecen como «Práctica IA · no oficial».
+
 ## Criterio de admisión
 
 Una pregunta se incorpora solo si se puede asociar a un tema de Padul y existe una respuesta oficial verificable. Se excluirán preguntas anuladas (por ejemplo, la 17 de Alcalá la Real), rectificadas sin plantilla definitiva y preguntas específicas de normativa ajena al temario de Padul.
