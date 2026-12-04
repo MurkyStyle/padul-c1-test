@@ -127,6 +127,8 @@ La coincidencia anterior verifica la **respuesta oficial del examen**. La audito
 
 ### Vigencia material: procedimiento y recursos
 
+En la revisión posterior se corrigió la referencia de la pregunta 32 de Granada 2025: los sistemas de firma de los interesados se regulan en el artículo 10 de la **Ley 39/2015**, no en la Ley 40/2015. También se adaptaron las opciones de la pregunta 16 de Granada 2024: su versión incorporada permitía interpretar como verdaderas varias opciones, mientras que el artículo 7.3 de la LO 3/2007 declara discriminatorios tanto el acoso sexual como el acoso por razón de sexo.
+
 Se ha comprobado el primer tramo de procedimiento de Granada contra el texto vigente de las Leyes 39/2015 y 40/2015.
 
 | Preguntas | Resultado | Base de contraste |
