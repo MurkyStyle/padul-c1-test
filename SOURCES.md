@@ -31,6 +31,8 @@ La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C
 
 **Seguridad Social, Administrativo C1 acceso libre, modelo A (ejercicio de 13/09/2025):** [cuestionario oficial](https://www.seg-social.es/descarga/es/CLMA_Administrativos_2024) y [plantilla definitiva](https://www.seg-social.es/descarga/es/PDAL1E_Administrativos_2024). Se incorporaron 16 preguntas de materias comunes compatibles con Padul, con redacción adaptada y la procedencia indicada en cada una. Se excluyeron las preguntas 62 y 65 anuladas por el tribunal, las materias específicas de Seguridad Social y una pregunta de Constitución ya prácticamente repetida en el banco.
 
+**Seguridad Social, Administrativo C1 acceso libre, llamamiento extraordinario (ejercicio de 26/10/2025):** [cuestionario oficial](https://www.seg-social.es/descarga/es/EALE_Administrativos_2024) y [plantilla definitiva](https://www.seg-social.es/descarga/es/PDEEAL_Administrativos_2024). Se incorporaron 18 preguntas de Constitución, procedimiento, personal y protección de datos compatibles con Padul, con procedencia y redacción adaptada señaladas en la aplicación. Se descartaron las cuestiones específicas del organismo y las ajenas al temario local.
+
 **Almansa 2024:** las [bases oficiales](https://almansa.es/wp-content/uploads/2024/11/BOP-71-24-P-24-Bases-convocatoria-cuatro-Administrativo-a.pdf) describen 40 preguntas y 5 de reserva; la web municipal ofrece la plantilla definitiva, pero aún no se ha localizado el cuestionario. No se han incorporado preguntas de esta prueba al banco.
 
 ## Criterio de admisión
