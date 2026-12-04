@@ -29,6 +29,8 @@ La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C
 
 **Benissanó 2024:** la [resolución definitiva del tribunal](https://ajuntamentbenissano.es/wp-content/uploads/2024/12/Anuncio-calificaciones-definitivas-1er-ejercicio-TEST.pdf) anuló las preguntas 14, 18 y 30 porque admitían más de una respuesta correcta; las sustituyó por las reservas 1, 2 y 3. La plantilla publicada antes de esa resolución no debe utilizarse sin esta corrección. La [página municipal del proceso](https://ajuntamentbenissano.es/es/oep/) enlaza la plantilla y las calificaciones, pero no el cuestionario con enunciados y opciones. No se han incorporado preguntas de esta prueba al banco.
 
+**Seguridad Social, Administrativo C1 acceso libre, modelo A (ejercicio de 13/09/2025):** [cuestionario oficial](https://www.seg-social.es/descarga/es/CLMA_Administrativos_2024) y [plantilla definitiva](https://www.seg-social.es/descarga/es/PDAL1E_Administrativos_2024). Se incorporaron 16 preguntas de materias comunes compatibles con Padul, con redacción adaptada y la procedencia indicada en cada una. Se excluyeron las preguntas 62 y 65 anuladas por el tribunal, las materias específicas de Seguridad Social y una pregunta de Constitución ya prácticamente repetida en el banco.
+
 **Almansa 2024:** las [bases oficiales](https://almansa.es/wp-content/uploads/2024/11/BOP-71-24-P-24-Bases-convocatoria-cuatro-Administrativo-a.pdf) describen 40 preguntas y 5 de reserva; la web municipal ofrece la plantilla definitiva, pero aún no se ha localizado el cuestionario. No se han incorporado preguntas de esta prueba al banco.
 
 ## Criterio de admisión
