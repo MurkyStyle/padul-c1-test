@@ -9,6 +9,10 @@ for(const name of ['reviewLink','isOfficial','questionId','shuffle','optionTextF
 for(let n=1;n<=40;n++){ctx.selectedTopic=String(n);let seen=new Set(),pool=Q.filter(q=>q[0]===String(n));for(let t=0;t<Math.ceil(pool.length/20)+2;t++){ctx.start('topic');assert.equal(ctx.deck.length,20,'deck length '+n);const ids=ctx.deck.map(q=>q[8]);assert.equal(new Set(ids).size,20,'repeat in test '+n);for(const q of ctx.deck){assert(q[4]>=0&&q[4]<q[3].length);assert(q[3].every(x=>typeof x==='string'));}ids.forEach(id=>seen.add(id));}assert.equal(seen.size,pool.length,'coverage '+n+' '+seen.size+'/'+pool.length);}
 for(const q of Q)assert(ctx.reviewLink(q),'link '+q[8]);
 for(const q of Q.filter(x=>/anteriores|respuestas? [A-D] y [A-D]|opciones? [A-D] y [A-D]/i.test(x[3].join(' '))))for(let j=0;j<20;j++){const v=ctx.shuffleAnswers(q);assert(!v[3].some(x=>/\\b(?:las|los|de las|de los) anteriores\\b/i.test(x)),'position token '+q[8]);}
+const byId=new Map(Q.map(q=>[q[8],q]));
+assert.equal(byId.get('inap-advo-l-2023-extra-q13')[4],0);
+assert.equal(byId.get('inap-advo-l-2025-extra-q9')[4],1);
+for(const id of ['inap-advo-l-2025-q3','inap-advo-l-2025-extra-q1','official-legacy-93','las-gabias-c1-2024-q2','junta-c21000-2025-q67'])assert(!byId.has(id),'excluded question '+id);
 console.log(JSON.stringify({questions:Q.length,topics:40,links:Q.length,cycleCoverage:'all',syntax:'valid'}));
 
 

@@ -518,3 +518,25 @@ Hallazgos y correcciones:
 - El contador del banco decía «oficiales verificadas», aunque la comprobación sustantiva individual de todo el banco no está cerrada. La interfaz dice simplemente «oficiales».
 
 Las pruebas comprueban sintaxis, enlaces de repaso, cobertura de los 40 bancos mediante ciclos de tests, ausencia de preguntas duplicadas dentro de cada test, referencias posicionales tras mezclar respuestas, recuperación de progreso dañado y alta/baja de fallos. Todas pasan. La revisión de vigencia y corrección jurídica individual de las 2.075 respuestas sigue fuera de esta auditoría funcional.
+
+## Contraste jurídico individual · iniciado el 5 de diciembre de 2026
+
+El control por pregunta se registra en [`LEGAL_AUDIT.csv`](LEGAL_AUDIT.csv). **«Contrastada» significa que se cotejaron enunciado, alternativas y clave con una fuente normativa primaria vigente; no implica que se haya vuelto a cotejar la plantilla original del examen.** Las demás permanecen como «pendiente». El registro se regenera con `node scripts/build-legal-ledger.cjs`.
+
+Estado de este tramo: **2.070 preguntas activas**, **46 contrastadas** con fuente primaria y **2.024 pendientes**. Las 73 preguntas que solo citan «Tema N» requieren una referencia jurídica o técnica específica antes de poder darse por verificadas. No se debe presentar el banco completo como jurídicamente comprobado.
+
+Correcciones y exclusiones realizadas:
+
+| ID | Medida | Motivo y fuente |
+| --- | --- | --- |
+| `inap-advo-l-2023-extra-q13` | Clave corregida de C a A | El art. 65.1 CE establece que el Rey distribuye libremente la asignación de su Casa; la explicación ya lo decía. [Constitución](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) |
+| `inap-advo-l-2025-extra-q9` | Clave corregida de C a B | El art. 138.1 CE menciona expresamente el hecho insular. [Constitución](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) |
+| `inap-advo-l-2025-q3` | Retirada | Todas las opciones contradecían la prohibición de acumular un acta autonómica con la de Diputado al Congreso (art. 67.1 CE). [Constitución](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229) |
+| `inap-advo-l-2025-extra-q1` | Retirada | Preguntaba **quién** designa a los magistrados del TC, pero las alternativas respondían **cuánto dura** su mandato. |
+| `official-legacy-93` | Retirada | El enunciado permitía escoger una afirmación verdadera incompleta además de la literal del art. 23.1 LBRL. [LBRL](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) |
+| `las-gabias-c1-2024-q2` | Retirada | Reducía a una resolución de Alcaldía los requisitos de celebrar un Pleno fuera de la sede; el art. 85 ROF exige fuerza mayor y admite convocatoria o resolución previa. [ROF](https://www.boe.es/buscar/act.php?id=BOE-A-1986-33252) |
+| `junta-c21000-2025-q67` | Retirada | Afirmaba que BMP no admite transparencia, aunque la documentación técnica de Microsoft admite canal alfa en BMP con cabecera V5. [Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/wic/bmp-format-overview) |
+| `ia-legacy-19` | Enunciado precisado | El índice numerado se exige **cuando se remite** el expediente (art. 70.2 LPAC). [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) |
+| `ia-legacy-15` | Enunciado precisado | Ahora pregunta por el umbral exacto de obligatoriedad de la Junta de Gobierno Local (art. 20.1.b LBRL). [LBRL](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) |
+
+En el mismo examen de consistencia se comprobó la referencia «A y C son correctas» de una pregunta de Málaga: la app adapta ahora esas letras cuando mezcla alternativas.
