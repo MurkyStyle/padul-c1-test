@@ -441,3 +441,11 @@ El banco queda en 1.795 preguntas. Los temas aún por debajo de 20 son 8 (13), 2
 Del cuestionario oficial de Hellín C1 2024 se seleccionaron cuatro preguntas para los temas deficitarios. La plantilla disponible es provisional, por lo que las respuestas de las preguntas 5, 12, 28 y 31 se comprobaron de nuevo en el BOE. La pregunta 22 del tema de procedimiento sancionador queda así en 20. El banco totaliza 1.799 preguntas; permanecen bajo 20 los temas 8 (14), 25 (18), 34 (12) y 35 (19).
 
 También se localizó el [proceso C1 del Ayuntamiento de Granada de julio de 2026](https://www.granada.org/inet/personal.nsf/codopo?clave=2023-2024-2025-OE-ADMINISTRATIVO&openagent=&tipo=1), con cuestionarios del 11 y del 13 de julio. Sus edictos históricos indican «Datos cancelados» y ya no entregan los PDF; no se incorporaron preguntas sin el cuestionario y la plantilla completos.
+
+## Teruel C1 2024 y Madrid C1
+
+Se revisaron las 100 preguntas ordinarias del cuestionario C1 de Teruel y su plantilla oficial de casillas. Se seleccionaron 51 preguntas sobre normativa estatal compartida con Padul; se excluyeron las específicas de Aragón, las de respuesta dudosa y las mal formadas. Diez de las seleccionadas tratan presupuesto y patrimonio; otras 41 cubren materias comunes. Las respuestas se leyeron de la plantilla y las referencias normativas se añadieron a cada pregunta.
+
+Se añadieron dos preguntas del C1 de Madrid sobre delegados de prevención y Comité de Seguridad y Salud. La pregunta 49 del mismo examen se descartó: su plantilla indica seis delegados para una empresa de 1.500 personas, pero el artículo 35.2 de la Ley 31/1995 establece cinco. La pregunta 55 de Hellín sobre ordenanzas fiscales se incorporó tras contrastar el artículo 19 TRLRHL; su plantilla continúa señalada como provisional.
+
+El banco queda en 1.853 preguntas. Los temas bajo el umbral de 20 son el 8 (16) y el 34 (12). El tema 25 llega a 20 y el 35 supera las 20.
