@@ -461,3 +461,7 @@ El banco queda en 1.868 preguntas. Los 40 temas alcanzan al menos 20; los temas 
 Se extrajeron las 45 preguntas del primer ejercicio de acceso libre celebrado el 7 de junio de 2026 y se cotejaron con el anexo II de la resolución de 23 de julio de 2026. La plantilla definitiva declara anuladas las preguntas 7, 8, 9 y 10; ninguna se incorporó. Las preguntas 41 y 44 figuran como reserva en la plantilla definitiva y se identifican como tales en la app. Las preguntas específicas de la Comunidad de Madrid y las que no correspondían a los 40 temas de Padul se descartaron. Se añadieron 20 preguntas originales con cuatro alternativas y una única respuesta marcada por la plantilla definitiva.
 
 El banco queda en 1.888 preguntas. Los 40 temas conservan un mínimo de 20.
+
+## Comunidad de Madrid C1, promoción interna 2026
+
+Se analizaron las 60 preguntas del cuestionario, con la plantilla definitiva correspondiente al llamamiento ordinario de 7/06/2026. Se añadieron 22 preguntas de legislación estatal compatibles con Padul y se descartaron las específicas de la Comunidad de Madrid, materias fuera del programa y preguntas de reserva sin clave aplicable al llamamiento ordinario. Cada respuesta incorporada coincide con su casilla en el anexo II. Se eliminaron del texto los pies de página arrastrados por la extracción del PDF. El banco pasa de 1.888 a 1.910 preguntas.
