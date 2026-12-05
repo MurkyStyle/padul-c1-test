@@ -1,4 +1,4 @@
-const CACHE_NAME='padul-c1-v30';
+const CACHE_NAME='padul-c1-v32';
 const APP_FILES=['./','./index.html','./manifest.webmanifest','./icons/app-icon.svg'];
 
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_FILES)).then(()=>self.skipWaiting())));

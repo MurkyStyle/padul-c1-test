@@ -465,3 +465,9 @@ El banco queda en 1.888 preguntas. Los 40 temas conservan un mínimo de 20.
 ## Comunidad de Madrid C1, promoción interna 2026
 
 Se analizaron las 60 preguntas del cuestionario, con la plantilla definitiva correspondiente al llamamiento ordinario de 7/06/2026. Se añadieron 22 preguntas de legislación estatal compatibles con Padul y se descartaron las específicas de la Comunidad de Madrid, materias fuera del programa y preguntas de reserva sin clave aplicable al llamamiento ordinario. Cada respuesta incorporada coincide con su casilla en el anexo II. Se eliminaron del texto los pies de página arrastrados por la extracción del PDF. El banco pasa de 1.888 a 1.910 preguntas.
+
+## Castilla y León C1 2026 y 2025
+
+Se descargaron los cuestionarios de 110 preguntas y las plantillas definitivas de los dos ejercicios de acceso libre. Se extrajeron y revisaron 110 enunciados de cada uno. Se seleccionaron 25 del ejercicio de 2026 y 26 del de 2025 por su relación con el temario de Padul. Se conservaron las cuatro opciones y los números originales; se retiraron únicamente pies de página incrustados en alguna opción durante la extracción del PDF. Cada índice de respuesta se cotejó con la casilla de la plantilla del mismo año. El banco pasa de 1.910 a 1.961 preguntas.
+
+Se comprobó la página de Sevilla 2022: hay plantillas definitivas, pero no un cuestionario recuperable en la página examinada. También se abrieron los dos edictos de Granada de julio de 2026; ambos muestran «Datos cancelados» y ya no permiten descargar el cuadernillo. No se incorporaron preguntas sin documento de origen verificable.
