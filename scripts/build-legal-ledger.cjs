@@ -24,7 +24,10 @@ for(const [id,article] of Object.entries({
  'inap-advo-l-2025-q10':'a121','granada-c1-2024-q40':'a121',
  'granada-c1-2024-q10':'a127','malaga-c1-2021-q48':'a128',
  'cadiz-dip-c1-2026-a-q21':'a78','teruel-c1-2024-q13':'a13',
- 'sevilla-ayto-c1-2026-m1-q71':'a25','malaga-aux-2021-q33':'a123'
+ 'sevilla-ayto-c1-2026-m1-q71':'a25','malaga-aux-2021-q33':'a123',
+ 'granada-c1-2025-q28':'a20','cadiz-dip-c1-2026-a-q32':'a4',
+ 'sevilla-ayto-c1-2026-m1-q63':'a13','jaen-c1-2025-theory-q18':'a13',
+ 'sevilla-c1-est-2026-q96':'a7'
 }))evidence[id]=[lbrl,'#'+article];
 for(const id of ['ia-legacy-60','jaen-c1-2025-theory-q14','junta-c1-2022-q11'])evidence[id]=[ce,'#a140'];
 for(const [id,article] of Object.entries({
@@ -35,7 +38,29 @@ for(const [id,article] of Object.entries({
  'malaga-c1-2021-q7':'a68','inap-advo-l-2024-a-q4':'a71'
 }))evidence[id]=[ce,'#'+article];
 evidence['inap-advo-l-2025-extra-q9']=[ce,'#a138'];
-for(const [id,article] of Object.entries({'official-legacy-95':'art78','malaga-c1-2025-s2-q28':'art102','granada-c1-2025-q56':'art82'}))evidence[id]=[rof,'#'+article];
+for(const [id,article] of Object.entries({'official-legacy-95':'art78','malaga-c1-2025-s2-q28':'art102','granada-c1-2025-q56':'art82','granada-c1-2025-q55':'art97','granada-c1-2025-q57':'art112'}))evidence[id]=[rof,'#'+article];
+// Revisión individual de todas las alternativas del tema 14 frente a los arts. 11, 13 y 15-18 LBRL.
+for(const q of Q.filter(q=>String(q[0])==='14')){
+  const article=q[6].match(/art(?:ículo)?\. ?(\d+)/i)?.[1]||'15';
+  evidence[q[8]]=[lbrl,'#a'+article];
+}
+// Revisión individual de todas las alternativas del tema 11.
+for(const q of Q.filter(q=>String(q[0])==='11')){
+  const ref=q[6];
+  const source=/ley 5\/2010|autonomía local de andalucía/i.test(ref)?'https://www.boe.es/buscar/act.php?id=BOE-A-2010-11491':
+    /carta europea/i.test(ref)?'https://www.boe.es/buscar/act.php?id=BOE-A-1989-4370':
+    /\bCE\b|constituci[oó]n|Tema 11/i.test(ref)?ce:lbrl;
+  const article=ref.match(/art(?:ículo)?\. ?(\d+)/i)?.[1]||'';
+  evidence[q[8]]=[source,article?'#a'+article:''];
+}
+// Revisión individual de enunciado, alternativas y clave del tema 12.
+for(const q of Q.filter(q=>String(q[0])==='12')){
+  const ref=q[6];
+  const source=/ROF/i.test(ref)?rof:/estatuto de autonom[ií]a|EAA/i.test(ref)?'https://www.boe.es/buscar/act.php?id=BOE-A-2007-5825':/^(CE|Constituci[oó]n)/i.test(ref)?ce:lbrl;
+  const article=ref.match(/art(?:ículo)?\. ?(\d+)/i)?.[1]||'';
+  evidence[q[8]]=[source,article?'#'+(source===rof?'art':'a')+article:''];
+}
+evidence['las-gabias-c1-2024-q21']=['https://www.boe.es/buscar/act.php?id=BOE-A-1999-21488','#a6'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);

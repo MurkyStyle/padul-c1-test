@@ -540,3 +540,9 @@ Correcciones y exclusiones realizadas:
 | `ia-legacy-15` | Enunciado precisado | Ahora pregunta por el umbral exacto de obligatoriedad de la Junta de Gobierno Local (art. 20.1.b LBRL). [LBRL](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392) |
 
 En el mismo examen de consistencia se comprobó la referencia «A y C son correctas» de una pregunta de Málaga: la app adapta ahora esas letras cuando mezcla alternativas.
+
+## Continuación del contraste jurídico · 5 de diciembre de 2026
+
+Se revisaron individualmente enunciados, alternativas y claves de los temas 11 (municipio), 12 (provincia), 13 (organización municipal) y 14 (población y padrón), frente a la Constitución, la LBRL, el ROF, el Estatuto andaluz, la Ley andaluza 5/2010 y la Carta Europea de Autonomía Local, según cada pregunta. El registro queda en **2.070 preguntas activas, 122 contrastadas con norma primaria y 1.948 pendientes**. La comprobación de la plantilla original de cada examen sigue siendo una tarea distinta.
+
+Se trasladó `las-gabias-c1-2024-q21` del tema 12 al 35 porque la desafectación de bienes comunales pertenece a patrimonio. Su plazo de más de diez años y los requisitos adicionales proceden del art. 6 de la [Ley andaluza 7/1999](https://www.boe.es/buscar/act.php?id=BOE-A-1999-21488). También se precisaron las referencias de `granada-c1-2025-q23`, `granada-c1-2025-q25` y `junta-c21000-2025-q28` al [ROF, art. 131](https://www.boe.es/buscar/act.php?id=BOE-A-1986-33252), y a la [LBRL, art. 33.4](https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392), respectivamente. El tema 12 conserva veinte preguntas para el test.
