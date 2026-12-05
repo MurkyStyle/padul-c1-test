@@ -435,3 +435,9 @@ El tablón oficial de Puente Genil publica en los edictos 227463 y 225959 el cue
 Se revisaron ambos ejercicios del proceso de Auxiliar Administrativo/a y sus plantillas oficiales. Diez preguntas de legislación común con Padul se añadieron con su número original y la categoría C2 visible: siete del primer cuestionario y tres del supuesto 2 del segundo. Las respuestas coinciden con las plantillas. El tribunal desestimó las alegaciones al primer ejercicio. Se excluyeron las preguntas propias de los estatutos del IMTUR, las fechas de su calendario y las materias sin ajuste claro al temario de Padul.
 
 El banco queda en 1.795 preguntas. Los temas aún por debajo de 20 son 8 (13), 22 (19), 25 (17), 34 (12) y 35 (18). La siguiente búsqueda debe priorizar prevención, procedimiento sancionador, ordenanzas, control del gasto y patrimonio.
+
+## Hellín C1 2024 y Granada C1 2026
+
+Del cuestionario oficial de Hellín C1 2024 se seleccionaron cuatro preguntas para los temas deficitarios. La plantilla disponible es provisional, por lo que las respuestas de las preguntas 5, 12, 28 y 31 se comprobaron de nuevo en el BOE. La pregunta 22 del tema de procedimiento sancionador queda así en 20. El banco totaliza 1.799 preguntas; permanecen bajo 20 los temas 8 (14), 25 (18), 34 (12) y 35 (19).
+
+También se localizó el [proceso C1 del Ayuntamiento de Granada de julio de 2026](https://www.granada.org/inet/personal.nsf/codopo?clave=2023-2024-2025-OE-ADMINISTRATIVO&openagent=&tipo=1), con cuestionarios del 11 y del 13 de julio. Sus edictos históricos indican «Datos cancelados» y ya no entregan los PDF; no se incorporaron preguntas sin el cuestionario y la plantilla completos.
