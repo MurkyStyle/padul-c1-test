@@ -505,3 +505,16 @@ Se revisó el banco y la lógica de la aplicación publicada. El banco contiene 
 - Mezcla repetida de las opciones con referencias posicionales, sin dejar expresiones «las anteriores» que cambien de sentido tras la mezcla.
 
 La auditoría funcional no equivale a volver a contrastar una por una las 2.075 respuestas con la normativa vigente y las plantillas oficiales. Esa comprobación jurídica individual sigue siendo una labor aparte.
+
+## Segunda auditoría funcional · 5 de diciembre de 2026
+
+Se repitieron las simulaciones en los 40 temas y se añadieron pruebas automatizadas en `tests/quiz.cjs` y `tests/state.cjs`. Se ejecutan con `node tests/quiz.cjs` y `node tests/state.cjs`.
+
+Hallazgos y correcciones:
+
+- Dos preguntas oficiales de Sevilla se referían a «las respuestas a) y b)». Tras mezclar alternativas, esa referencia podía señalar otras respuestas. Ahora se actualizan las letras conforme al orden mostrado.
+- Un valor de progreso dañado en el almacenamiento local podía detener la carga de la aplicación. Ahora se recupera un estado inicial válido. También se elimina la duplicación histórica de temas practicados.
+- El historial de temas practicados añadía el mismo tema en cada respuesta y crecía sin límite útil. Ahora cada tema aparece una sola vez.
+- El contador del banco decía «oficiales verificadas», aunque la comprobación sustantiva individual de todo el banco no está cerrada. La interfaz dice simplemente «oficiales».
+
+Las pruebas comprueban sintaxis, enlaces de repaso, cobertura de los 40 bancos mediante ciclos de tests, ausencia de preguntas duplicadas dentro de cada test, referencias posicionales tras mezclar respuestas, recuperación de progreso dañado y alta/baja de fallos. Todas pasan. La revisión de vigencia y corrección jurídica individual de las 2.075 respuestas sigue fuera de esta auditoría funcional.
