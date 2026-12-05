@@ -429,3 +429,9 @@ Se procesaron los dos ejercicios del proceso C1 del Instituto Municipal de Turis
 El banco queda en 1.785 preguntas. Siguen por debajo del umbral de 20 para iniciar un test estándar los temas 8 (10), 11 (19), 22 (19), 25 (15), 34 (12) y 35 (18). El tema 35 se reforzó con tres preguntas oficiales sobre bienes locales andaluces.
 
 El tablón oficial de Puente Genil publica en los edictos 227463 y 225959 el cuestionario y la plantilla definitiva del C1 2026. La sede carga los PDFs mediante un botón que no entregó el archivo durante esta revisión; no se transcribió ninguna pregunta de ese proceso sin disponer del documento completo.
+
+## IMTUR Córdoba C2 2025
+
+Se revisaron ambos ejercicios del proceso de Auxiliar Administrativo/a y sus plantillas oficiales. Diez preguntas de legislación común con Padul se añadieron con su número original y la categoría C2 visible: siete del primer cuestionario y tres del supuesto 2 del segundo. Las respuestas coinciden con las plantillas. El tribunal desestimó las alegaciones al primer ejercicio. Se excluyeron las preguntas propias de los estatutos del IMTUR, las fechas de su calendario y las materias sin ajuste claro al temario de Padul.
+
+El banco queda en 1.795 preguntas. Los temas aún por debajo de 20 son 8 (13), 22 (19), 25 (17), 34 (12) y 35 (18). La siguiente búsqueda debe priorizar prevención, procedimiento sancionador, ordenanzas, control del gasto y patrimonio.
