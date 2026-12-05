@@ -449,3 +449,9 @@ Se revisaron las 100 preguntas ordinarias del cuestionario C1 de Teruel y su pla
 Se añadieron dos preguntas del C1 de Madrid sobre delegados de prevención y Comité de Seguridad y Salud. La pregunta 49 del mismo examen se descartó: su plantilla indica seis delegados para una empresa de 1.500 personas, pero el artículo 35.2 de la Ley 31/1995 establece cinco. La pregunta 55 de Hellín sobre ordenanzas fiscales se incorporó tras contrastar el artículo 19 TRLRHL; su plantilla continúa señalada como provisional.
 
 El banco queda en 1.853 preguntas. Los temas bajo el umbral de 20 son el 8 (16) y el 34 (12). El tema 25 llega a 20 y el 35 supera las 20.
+
+## Cierre del umbral de 20
+
+Se revisó el segundo ejercicio C1 del Ayuntamiento de Madrid y se adaptaron siete preguntas con respuesta contrastada sobre intervención y gasto. Se etiquetaron como práctica no oficial porque sus enunciados se resumieron para que puedan resolverse sin leer el supuesto extenso. Las dos preguntas del primer ejercicio sobre prevención también se etiquetaron como adaptadas. Se añadieron además ocho preguntas de práctica sobre los artículos 18, 19, 21 y 22 de la Ley 31/1995, 216 y 219 TRLRHL y 7 y 8 del RD 424/2017. Tienen cuatro opciones con una única respuesta válida y referencia normativa.
+
+El banco queda en 1.868 preguntas. Los 40 temas alcanzan al menos 20; los temas 8 y 34 quedan exactamente en 20, por lo que su variedad sigue siendo limitada. Se mantiene la prioridad de incorporar preguntas oficiales adicionales en esos dos temas.
