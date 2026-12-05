@@ -479,3 +479,7 @@ Se revisaron los acuerdos del tribunal de turno libre y del segundo examen aplaz
 ## Junta de Andalucía C1.1000, 2022 y 2021
 
 Se extrajeron completos los dos cuadernillos y sus plantillas oficiales. De 2022 se seleccionaron 38 preguntas y de 2021, 32. Se cotejaron las letras con la plantilla de cada ejercicio; para 2021 se aplicó el acuerdo posterior, que modifica la pregunta 46 y anula 53, 68 y 77, todas excluidas. Se revisó que las 70 preguntas tengan cuatro opciones, una respuesta marcada, identificador único y ningún enunciado idéntico a otro del banco. El total pasa de 1.970 a 2.040 preguntas.
+
+## Castilla-La Mancha C1 Administrativo 2025
+
+Se extrajeron las 85 preguntas de la primera parte del cuestionario y se cotejaron con la plantilla definitiva aprobada el 29/10/2025. De las 80 principales se incorporaron 35 compatibles con Padul, manteniendo el enunciado y las cuatro opciones originales; se retiraron únicamente pies de página arrastrados por el extractor PDF. La pregunta 68 fue anulada y quedó fuera. No hay enunciados idénticos duplicados en el nuevo lote. El banco pasa de 2.040 a 2.075 preguntas.
