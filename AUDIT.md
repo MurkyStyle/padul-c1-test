@@ -421,3 +421,11 @@ Se incorporaron 40 preguntas del ejercicio único celebrado el 30/05/2026, con t
 Tras esta incorporación el banco tiene 1.693 preguntas repartidas entre los 40 temas. Ocho temas siguen por debajo de las 20 preguntas necesarias para abrir un test estándar de ese tema: 8 (10), 10 (19), 11 (15), 14 (18), 22 (19), 25 (15), 34 (12) y 35 (15). Los temas con menos preguntas oficiales son 36 (6), 24 (7), 32 (7), 8 (8) y 34 (10). Se buscarán exámenes locales compatibles para estos temas; la práctica redactada por IA seguirá identificada como no oficial.
 
 Las 16 preguntas del examen de promoción interna de Sevilla del 26/11/2026 siguen asociadas a plantilla provisional. La página municipal del proceso no publicaba una plantilla definitiva en la revisión del 05/12/2026.
+
+## IMTUR Córdoba C1 2025 y búsqueda de Puente Genil 2026
+
+Se procesaron los dos ejercicios del proceso C1 del Instituto Municipal de Turismo de Córdoba. El primer ejercicio aporta 66 preguntas; el segundo, 26 de los supuestos 1 a 3. Todas tienen cuatro opciones y se cotejaron con las plantillas oficiales. La resolución del primer ejercicio confirmó que no se anuló ninguna de las 80 preguntas ordinarias. La resolución de alegaciones del segundo ejercicio mantuvo las respuestas de las preguntas incorporadas y aprobó una plantilla definitiva. Se descartaron las preguntas sobre competencias internas del IMTUR, los enunciados del supuesto 4 sin cuatro opciones y las preguntas 79 y 80 del primer cuestionario, que repetían literalmente las 75 y 76.
+
+El banco queda en 1.785 preguntas. Siguen por debajo del umbral de 20 para iniciar un test estándar los temas 8 (10), 11 (19), 22 (19), 25 (15), 34 (12) y 35 (18). El tema 35 se reforzó con tres preguntas oficiales sobre bienes locales andaluces.
+
+El tablón oficial de Puente Genil publica en los edictos 227463 y 225959 el cuestionario y la plantilla definitiva del C1 2026. La sede carga los PDFs mediante un botón que no entregó el archivo durante esta revisión; no se transcribió ninguna pregunta de ese proceso sin disponer del documento completo.
