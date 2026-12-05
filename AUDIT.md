@@ -455,3 +455,9 @@ El banco queda en 1.853 preguntas. Los temas bajo el umbral de 20 son el 8 (16) 
 Se revisó el segundo ejercicio C1 del Ayuntamiento de Madrid y se adaptaron siete preguntas con respuesta contrastada sobre intervención y gasto. Se etiquetaron como práctica no oficial porque sus enunciados se resumieron para que puedan resolverse sin leer el supuesto extenso. Las dos preguntas del primer ejercicio sobre prevención también se etiquetaron como adaptadas. Se añadieron además ocho preguntas de práctica sobre los artículos 18, 19, 21 y 22 de la Ley 31/1995, 216 y 219 TRLRHL y 7 y 8 del RD 424/2017. Tienen cuatro opciones con una única respuesta válida y referencia normativa.
 
 El banco queda en 1.868 preguntas. Los 40 temas alcanzan al menos 20; los temas 8 y 34 quedan exactamente en 20, por lo que su variedad sigue siendo limitada. Se mantiene la prioridad de incorporar preguntas oficiales adicionales en esos dos temas.
+
+## Comunidad de Madrid C1 2026
+
+Se extrajeron las 45 preguntas del primer ejercicio de acceso libre celebrado el 7 de junio de 2026 y se cotejaron con el anexo II de la resolución de 23 de julio de 2026. La plantilla definitiva declara anuladas las preguntas 7, 8, 9 y 10; ninguna se incorporó. Las preguntas 41 y 44 figuran como reserva en la plantilla definitiva y se identifican como tales en la app. Las preguntas específicas de la Comunidad de Madrid y las que no correspondían a los 40 temas de Padul se descartaron. Se añadieron 20 preguntas originales con cuatro alternativas y una única respuesta marcada por la plantilla definitiva.
+
+El banco queda en 1.888 preguntas. Los 40 temas conservan un mínimo de 20.
