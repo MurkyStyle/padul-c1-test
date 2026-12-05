@@ -61,6 +61,19 @@ for(const q of Q.filter(q=>String(q[0])==='12')){
   evidence[q[8]]=[source,article?'#'+(source===rof?'art':'a')+article:''];
 }
 evidence['las-gabias-c1-2024-q21']=['https://www.boe.es/buscar/act.php?id=BOE-A-1999-21488','#a6'];
+// Tema 17: contraste individual con los arts. 16, 26-28, 31 y 70 LPAC.
+for(const [id,article] of Object.entries({
+ 'ia-legacy-64':70,'granada-c1-2025-q39':31,'junta-c21000-2025-q19':26,
+ 'inap-advo-l-2020-q11':16,'las-gabias-c1-2024-q38':70,
+ 'inap-advo-l-2025-extra-q15':26,'inap-advo-l-2025-q13':16,
+ 'malaga-c1-2025-s2-q31':16,'malaga-c1-2025-s2-q32':26,
+ 'malaga-c1-2021-q77':70,'malaga-aux-2021-q6':26,
+ 'malaga-aux-2021-q14':16,'granada-c1-2024-q45':70,
+ 'granada-c1-2024-q46':70,'sevilla-c1-est-2026-q7':27,
+ 'sevilla-c1-est-2026-q8':28,'sevilla-c1-est-2026-q9':28,
+ 'jcyl-c1-2026-64':26,'jcyl-c1-2025-62':26,
+ 'jcyl-c1-2025-64':17
+}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+article];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
