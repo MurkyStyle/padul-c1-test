@@ -483,3 +483,25 @@ Se extrajeron completos los dos cuadernillos y sus plantillas oficiales. De 2022
 ## Castilla-La Mancha C1 Administrativo 2025
 
 Se extrajeron las 85 preguntas de la primera parte del cuestionario y se cotejaron con la plantilla definitiva aprobada el 29/10/2025. De las 80 principales se incorporaron 35 compatibles con Padul, manteniendo el enunciado y las cuatro opciones originales; se retiraron únicamente pies de página arrastrados por el extractor PDF. La pregunta 68 fue anulada y quedó fuera. No hay enunciados idénticos duplicados en el nuevo lote. El banco pasa de 2.040 a 2.075 preguntas.
+
+## Auditoría funcional · 5 de diciembre de 2026
+
+Se revisó el banco y la lógica de la aplicación publicada. El banco contiene **2.075 preguntas**, distribuidas en **40 temas**: **1.585 oficiales** y **490 de práctica IA**. El tema con menos preguntas tiene 20. Esta cifra sustituye los recuentos históricos de las secciones anteriores.
+
+### Fallos corregidos
+
+- **25 preguntas ocultas en siete temas:** su número de tema era numérico y la selección usa texto. Ahora todos los números de tema se normalizan al cargar el banco. En particular, el tema 34 vuelve a mostrar sus 20 preguntas.
+- **Mezcla de alternativas:** expresiones como «las dos anteriores», «todas las anteriores» y «las opciones B y C» conservan la referencia a las opciones originales tras el cambio de orden.
+- **Cambio de ciclo:** antes podían descartarse preguntas aún no vistas cuando quedaban menos de 20. Ahora entran todas las pendientes y se completa el test con preguntas del ciclo nuevo, sin duplicados en el mismo test.
+- **Enlaces de repaso:** se añade el tema 39 (Windows) y se prioriza la norma citada en cada pregunta para varias leyes principales. El enlace se denomina «fuente de repaso» porque también puede conducir a documentación técnica.
+- **Actualización:** se incrementó la versión de la caché del servicio sin conexión para distribuir los cambios.
+
+### Comprobaciones automáticas
+
+- Sintaxis JavaScript válida; 2.075 registros bien formados, con identificador único, respuesta dentro del rango de opciones y referencia no vacía.
+- 40 temas disponibles, con al menos 20 preguntas cada uno.
+- Simulación de varios tests consecutivos en los 40 temas: 20 preguntas por test, sin duplicados dentro de un test y cobertura de todas las preguntas del tema a lo largo de los ciclos.
+- Enlace de repaso no vacío para las 2.075 preguntas.
+- Mezcla repetida de las opciones con referencias posicionales, sin dejar expresiones «las anteriores» que cambien de sentido tras la mezcla.
+
+La auditoría funcional no equivale a volver a contrastar una por una las 2.075 respuestas con la normativa vigente y las plantillas oficiales. Esa comprobación jurídica individual sigue siendo una labor aparte.
