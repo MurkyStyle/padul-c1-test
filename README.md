@@ -9,7 +9,7 @@ La aplicación es una PWA: abre la web publicada con Chrome en Android y elige *
 ## Diseño de estudio
 
 - Selector desplegable con el número y título de cada tema.
-- Tests aleatorios de 20 preguntas del tema elegido, sin repeticiones en un mismo intento. Cada tema necesita un banco mínimo de 100 preguntas antes de habilitar sus tests estándar, para que cada intento sea realmente distinto.
+- Tests aleatorios de 20 preguntas del tema elegido, sin repeticiones en un mismo intento. El test se habilita con 20 preguntas disponibles; 100 por tema es el objetivo de amplitud del banco. Los temas con menos de 20 preguntas aún no permiten iniciar el test estándar.
 - Fallos almacenados por tema y eliminados al responder correctamente en un repaso posterior.
 - Enlace de repaso a la norma aplicable tras un fallo.
 
@@ -19,4 +19,4 @@ La auditoría cubre administraciones de toda España, no solo de Andalucía. Se 
 
 Cada incorporación oficial debe registrar organismo convocante, fecha, enlace directo al cuestionario y enlace a la plantilla correctora o resolución definitiva. No se publicarán en este repositorio copias de los PDFs fuente: se conservarán sus enlaces oficiales.
 
-La aplicación solo utiliza preguntas oficiales que hayan sido cotejadas con su cuestionario y plantilla. No se incluyen preguntas generadas por IA. Para el examen prevalece siempre el texto vigente de la norma y la plantilla definitiva del órgano convocante.
+La aplicación contiene preguntas oficiales cotejadas con el cuestionario y la plantilla, y preguntas de práctica redactadas para completar temas con menos exámenes disponibles. Estas últimas aparecen identificadas en pantalla como **«Práctica IA · no oficial»**. Para el examen prevalece siempre el texto vigente de la norma y la plantilla definitiva del órgano convocante.

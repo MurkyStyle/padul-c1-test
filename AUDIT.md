@@ -413,3 +413,11 @@ Este bloque C2 se usa únicamente como fuente secundaria para materias coinciden
 | 23, 28 y 44 a 47 | Conservadas: Administración Local en la CE, competencias provinciales, reforma del art. 49 en 2024, amparo, libertad de información y vivienda. | CE, arts. 53.2, 20.5, 47, 137 a 142 y 49; LBRL, art. 33. |
 | 24, 26 y 48 a 51 | Conservadas: clases de competencias andaluzas, Fondo de Compensación, Presidencia, Parlamento, Junta y Defensor del Pueblo Andaluz. | CE, art. 158.2; Estatuto de Autonomía, arts. 42, 117 y preceptos institucionales aplicables. |
 | 25 | **Excluida** (`junta-c21000-2025-q25`). La plantilla definitiva marca A («aguas minerales y termales»), pero la opción B reproduce de forma muy cercana otra competencia exclusiva del mismo art. 50.1 del Estatuto («recursos y aprovechamientos hidráulicos»). | Se aplica el criterio de una única respuesta inequívoca para un test C1 de Padul. |
+
+## Junta C1.1000 promoción interna 2026 y cobertura del banco
+
+Se incorporaron 40 preguntas del ejercicio único celebrado el 30/05/2026, con tres opciones por pregunta. El cuestionario y la plantilla definitiva están enlazados en `SOURCES.md`. Cada respuesta se cotejó por número con la plantilla; se excluyeron las preguntas sobre gestión interna de la Junta. La referencia de la pregunta 100 del Ayuntamiento de Sevilla estabilización 2026 se corrigió de Ley 40/2015 a Constitución Española, artículo 106.1.
+
+Tras esta incorporación el banco tiene 1.693 preguntas repartidas entre los 40 temas. Ocho temas siguen por debajo de las 20 preguntas necesarias para abrir un test estándar de ese tema: 8 (10), 10 (19), 11 (15), 14 (18), 22 (19), 25 (15), 34 (12) y 35 (15). Los temas con menos preguntas oficiales son 36 (6), 24 (7), 32 (7), 8 (8) y 34 (10). Se buscarán exámenes locales compatibles para estos temas; la práctica redactada por IA seguirá identificada como no oficial.
+
+Las 16 preguntas del examen de promoción interna de Sevilla del 26/11/2026 siguen asociadas a plantilla provisional. La página municipal del proceso no publicaba una plantilla definitiva en la revisión del 05/12/2026.
