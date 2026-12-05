@@ -475,3 +475,7 @@ Se comprobó la página de Sevilla 2022: hay plantillas definitivas, pero no un 
 ## Práctica inspirada en reclamaciones de Sevilla C1 2022
 
 Se revisaron los acuerdos del tribunal de turno libre y del segundo examen aplazado. Contienen artículos y motivos de algunas reclamaciones, pero no el texto completo del cuadernillo. Se redactaron nueve preguntas nuevas sobre los arts. 88, 124, 126 y 129 de la Ley 39/2015; 84 LBRL; 110 TRLRHL; y 8 de la Ley 19/2013. Cada respuesta se cotejó con el texto consolidado correspondiente. Las nueve se etiquetan como práctica no oficial con opciones y enunciados generados, evitando atribuirlos al examen. El banco pasa de 1.961 a 1.970 preguntas.
+
+## Junta de Andalucía C1.1000, 2022 y 2021
+
+Se extrajeron completos los dos cuadernillos y sus plantillas oficiales. De 2022 se seleccionaron 38 preguntas y de 2021, 32. Se cotejaron las letras con la plantilla de cada ejercicio; para 2021 se aplicó el acuerdo posterior, que modifica la pregunta 46 y anula 53, 68 y 77, todas excluidas. Se revisó que las 70 preguntas tengan cuatro opciones, una respuesta marcada, identificador único y ningún enunciado idéntico a otro del banco. El total pasa de 1.970 a 2.040 preguntas.
