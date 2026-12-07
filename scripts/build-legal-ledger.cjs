@@ -104,6 +104,13 @@ for(const [id,article] of Object.entries({
  'jerez-c1-2023-e1-q39':54,'jerez-c1-2023-e1-q40':71
 }))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+article];
 evidence['jerez-c1-2023-e1-q35']=['https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763','#a1'];
+evidence['jerez-c1-2023-e1-q44']=['https://eur-lex.europa.eu/eli/reg/2016/679/oj','#art_4'];
+evidence['jerez-c1-2023-e1-q45']=['https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115','#a3'];
+for(const [id,article] of Object.entries({'jerez-c1-2023-e1-q47':3,'jerez-c1-2023-e1-q48':4}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292','#a'+article];
+for(const [id,article] of Object.entries({'jerez-c1-2023-e1-q65':17,'jerez-c1-2023-e1-q69':20,'jerez-c1-2023-e1-q70':2}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214','#a'+article];
+evidence['jerez-c1-2023-e1-q72']=[lbrl,'#a90'];
+for(const [id,article] of Object.entries({'jerez-c1-2023-e1-q73':97,'jerez-c1-2023-e1-q74':15}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719','#a'+article];
+evidence['jerez-c1-2023-e1-q75']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a16'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
