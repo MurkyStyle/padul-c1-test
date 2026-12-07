@@ -580,3 +580,7 @@ Se revisó después la franja 41–75 del mismo cuestionario y se incorporaron o
 ## Jerez, segundo ejercicio · 7 de diciembre de 2026
 
 Se cotejaron las 40 preguntas ordinarias con la plantilla definitiva municipal (anuladas 9 y 29) y con las normas vigentes. Se incorporaron 27 preguntas (1–5, 11–16, 18, 20, 22–27, 31–33 y 35–39), con redacción abreviada o adaptada y clave contrastada. La 23 cita ahora correctamente el RD 500/1990 para las fases del gasto; la 33 precisa que el acto agota la vía administrativa. No se incorporaron las preguntas 6–8, 10, 17, 19, 21, 28, 30, 34 y 40: algunas son locales, otras requieren una adaptación jurídica adicional o son muy próximas a las incorporadas. Las cuatro reservas quedan pendientes de revisión. Total: 2.120 activas; 249 contrastadas; 1.871 pendientes.
+
+## Jerez, reservas y promoción interna · 7 de diciembre de 2026
+
+Se incorporaron tres reservas del segundo ejercicio libre de 2023 (1, 3 y 4) cotejadas con su plantilla definitiva y las leyes 19/2013, 9/2017 y 40/2015. Se excluyó la reserva 2 por depender de un plazo de personal propio de Jerez. Del segundo ejercicio de promoción interna C1 del 21/05/2026 se incorporaron 11 de 15 preguntas (1–3, 7, 9–15). Solo hay plantilla provisional en la web municipal; cada pregunta se cotejó además con LPAC o LBRL y queda identificada como provisional. No se incorporaron las preguntas 4–6 ni 8 por su formulación problemática o por depender del cómputo concreto del supuesto. Estado: 2.134 preguntas activas, 263 contrastadas y 1.871 pendientes.

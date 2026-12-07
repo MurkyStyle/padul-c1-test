@@ -119,6 +119,11 @@ for(const [n,a] of Object.entries({22:118,24:63,25:151,26:44,27:36}))evidence[`j
 for(const [n,a] of Object.entries({37:32,38:34}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a'+a];
 evidence['jerez-c1-2023-e2-q23']=['https://www.boe.es/buscar/act.php?id=BOE-A-1990-9664','#a52'];
 evidence['jerez-c1-2023-e2-q31']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a91'];
+evidence['jerez-c1-2023-e2-r1']=['https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887','#a12'];
+evidence['jerez-c1-2023-e2-r3']=['https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902','#a101'];
+evidence['jerez-c1-2023-e2-r4']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a34'];
+for(const [n,a] of Object.entries({1:4,2:43,3:41,7:41,9:44,10:56,12:123,13:124,14:123,15:25}))evidence[`jerez-c1-pi-2026-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+a];
+evidence['jerez-c1-pi-2026-e2-q11']=[lbrl,'#a52'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
