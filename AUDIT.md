@@ -602,3 +602,9 @@ Estado tras el cierre: **2.188 preguntas activas, 317 contrastadas con norma pri
 Se revisó el primer ejercicio del 31/07/2026, modelos 1 y 2, con la plantilla publicada por el tribunal y la resolución posterior de alegaciones. El modelo 2 reordena las preguntas; no representa otro bloque de contenido. Se incorporaron **41 preguntas del modelo 1**, incluidas dos reservas (66 y 67), correspondientes a normas estatales y locales generales aplicables al temario de Padul. Sus respuestas se cotejaron con Constitución, LBRL, LPAC, LRJSP, LCSP, TREBEP, TRLRHL, LGS, TRRL, RBEL y LPRL según el caso. La pregunta 55 se marcó con la opción B conforme a la rectificación del tribunal, no con la A de la plantilla inicial.
 
 No se incorporaron las preguntas específicas del Estatuto canario ni de ordenanzas propias de La Laguna, ni las que precisan un supuesto local, tienen redacción problemática o repiten de forma sustancial otra pregunta del banco. Estado tras este lote: **2.229 preguntas activas, 358 contrastadas con norma primaria y 1.871 pendientes**.
+
+## Zaragoza, Administrativo C1 promoción interna · 7 de diciembre de 2026
+
+Se descargó el cuestionario del 12/09/2026 y se leyó visualmente la plantilla definitiva, que se publica como imagen. Se cotejaron las claves con los artículos citados de la Ley 39/2015 y del TREBEP. Se incorporaron **38 preguntas compatibles** (34 ordinarias y las reservas 2 a 5), con redacción adaptada y número original. El acuerdo municipal posterior confirma que la pregunta 35 está anulada; se excluyó. También quedaron fuera las preguntas 3 y 4 por referirse al acuerdo laboral propio de Zaragoza, y las 14, 24, 33 y reserva 1 por formulación ambigua o poco fiable para estudiar Padul.
+
+Estado tras el lote: **2.267 preguntas activas, 396 contrastadas con norma primaria y 1.871 pendientes**. Pruebas de cuestionario y persistencia correctas.
