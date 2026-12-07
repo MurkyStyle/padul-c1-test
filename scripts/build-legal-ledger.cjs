@@ -92,6 +92,18 @@ for(const q of Q.filter(q=>String(q[0])==='16'&&/Ley 40\/2015/.test(q[6]))){
   const article=q[6].match(/art(?:ículo)?\. ?(\d+)/i)?.[1];
   evidence[q[8]]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566',article?'#a'+article:''];
 }
+// Jerez 2023, primer ejercicio: preguntas cotejadas con plantilla definitiva y norma vigente.
+for(const [id,article] of Object.entries({
+ 'jerez-c1-2023-e1-q21':79,'jerez-c1-2023-e1-q22':82
+}))evidence[id]=[rof,'#art'+article];
+for(const [id,article] of Object.entries({
+ 'jerez-c1-2023-e1-q26':49,'jerez-c1-2023-e1-q30':85
+}))evidence[id]=[lbrl,'#a'+article];
+for(const [id,article] of Object.entries({
+ 'jerez-c1-2023-e1-q37':47,'jerez-c1-2023-e1-q38':40,
+ 'jerez-c1-2023-e1-q39':54,'jerez-c1-2023-e1-q40':71
+}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+article];
+evidence['jerez-c1-2023-e1-q35']=['https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763','#a1'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);

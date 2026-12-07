@@ -566,3 +566,11 @@ Correcciones del tema 16:
 - `armilla-c1-2024-q16`: la referencia genérica se sustituyó por el art. 22.1.d.
 
 La procedencia de las preguntas modificadas distingue las precisiones editoriales de la redacción del examen. Sigue pendiente el contraste normativo individual del resto del banco y, por separado, la comprobación de cada plantilla original.
+
+## Exámenes de Jerez localizados · 7 de diciembre de 2026
+
+La [página oficial del proceso de Administrativo C1 de Jerez](https://www.jerez.es/ofertas-de-empleo-publico/procesos-selectivos-en-tramite/administrativo-2019) publica cuestionarios y plantillas definitivas de los dos ejercicios de 2023. Se descargó y cotejó el primer ejercicio: de sus 80 preguntas ordinarias y 8 de reserva, se incorporaron **12 ordinarias** compatibles con el programa de Padul, con número de origen, clave de la plantilla y artículo vigente. Las preguntas añadidas son 21, 22, 25, 26, 30, 31, 32, 35 y 37 a 40. Se abre la clasificación de las restantes y del segundo ejercicio; no se atribuye a estos documentos ninguna pregunta aún no revisada.
+
+En la pregunta 31, el cuadernillo citaba el art. 70 ROF, pero la atribución vigente utilizada para la respuesta está en el art. 33.2.f LBRL; se adaptaron los distractores y se dejó indicado. Los otros enunciados abreviados o adaptados están señalados como tales en su procedencia. La [página municipal de promoción interna C1](https://www.jerez.es/ofertas-de-empleo-publico/procesos-selectivos-en-tramite/oep-2019-2020-2021-promocion-interna/administrativo-promocion-interna-oep-2020-2021) también aporta un cuestionario de 2026, pero su plantilla localizada es provisional y no se ha importado.
+
+Tras este lote: **2.082 preguntas activas, 211 contrastadas con norma primaria y 1.871 pendientes**. Las 12 nuevas también se comprobaron contra la plantilla definitiva de Jerez.
