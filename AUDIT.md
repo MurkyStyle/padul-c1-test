@@ -576,3 +576,7 @@ En la pregunta 31, el cuadernillo citaba el art. 70 ROF, pero la atribución vig
 Tras este lote: **2.082 preguntas activas, 211 contrastadas con norma primaria y 1.871 pendientes**. Las 12 nuevas también se comprobaron contra la plantilla definitiva de Jerez.
 
 Se revisó después la franja 41–75 del mismo cuestionario y se incorporaron otras **11 preguntas** compatibles: 44, 45, 47, 48, 65, 69, 70, 72, 73, 74 y 75. Se cotejaron con la plantilla definitiva y, respectivamente, con el RGPD, la ley de igualdad, la ley de prevención, el TRLRHL, la LBRL, el TREBEP y la Ley 39/2015. La pregunta 65 se precisó para distinguir la aprobación definitiva de la entrada en vigor de la ordenanza fiscal. Estado acumulado: **2.093 activas, 222 contrastadas con norma primaria y 1.871 pendientes**. La incorporación del examen de Jerez sigue siendo parcial.
+
+## Jerez, segundo ejercicio · 7 de diciembre de 2026
+
+Se cotejaron las 40 preguntas ordinarias con la plantilla definitiva municipal (anuladas 9 y 29) y con las normas vigentes. Se incorporaron 27 preguntas (1–5, 11–16, 18, 20, 22–27, 31–33 y 35–39), con redacción abreviada o adaptada y clave contrastada. La 23 cita ahora correctamente el RD 500/1990 para las fases del gasto; la 33 precisa que el acto agota la vía administrativa. No se incorporaron las preguntas 6–8, 10, 17, 19, 21, 28, 30, 34 y 40: algunas son locales, otras requieren una adaptación jurídica adicional o son muy próximas a las incorporadas. Las cuatro reservas quedan pendientes de revisión. Total: 2.120 activas; 249 contrastadas; 1.871 pendientes.

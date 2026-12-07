@@ -111,6 +111,14 @@ for(const [id,article] of Object.entries({'jerez-c1-2023-e1-q65':17,'jerez-c1-20
 evidence['jerez-c1-2023-e1-q72']=[lbrl,'#a90'];
 for(const [id,article] of Object.entries({'jerez-c1-2023-e1-q73':97,'jerez-c1-2023-e1-q74':15}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719','#a'+article];
 evidence['jerez-c1-2023-e1-q75']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a16'];
+// Jerez 2023, segundo ejercicio: plantilla definitiva y preceptos vigentes.
+for(const [n,a] of Object.entries({1:48,2:59,3:23,4:63,5:87}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719','#a'+a];
+for(const [n,a] of Object.entries({11:17,14:17,15:13,18:20,20:20}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887','#a'+a];
+for(const [n,a] of Object.entries({12:14,13:16,16:6,32:91,33:123,35:21,36:24,39:91}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+a];
+for(const [n,a] of Object.entries({22:118,24:63,25:151,26:44,27:36}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902','#a'+a];
+for(const [n,a] of Object.entries({37:32,38:34}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a'+a];
+evidence['jerez-c1-2023-e2-q23']=['https://www.boe.es/buscar/act.php?id=BOE-A-1990-9664','#a52'];
+evidence['jerez-c1-2023-e2-q31']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a91'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
