@@ -1,5 +1,7 @@
 # Fuentes oficiales auditadas
 
+**Ayuntamiento de San Cristóbal de La Laguna, 6 plazas de Administrativo C1 (31/07/2026):** [cuestionario oficial, modelo 1](https://lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Empleo-Publico/2026/SEIS-6-PLAZAS-DE-ADMINISTRATIVO_A-/Primer-Ejercicio_1_C1.pdf), [plantilla publicada](https://lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Empleo-Publico/2026/SEIS-6-PLAZAS-DE-ADMINISTRATIVO_A-/ANUNCIO-WEB-PLANTILLA-DE-CORRECCION-C1_signed.pdf) y [acuerdo de rectificación de la pregunta 55](https://lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Empleo-Publico/2026/SEIS-6-PLAZAS-DE-ADMINISTRATIVO_A-/Anuncio-calificaciones-definitivas-C1_signed.pdf). Se incorporaron 41 preguntas compatibles con Padul, incluidas dos reservas, con redacción abreviada y respuesta cotejada con norma primaria. El modelo 2 reordena las preguntas del modelo 1 y no se importó como examen distinto. Se excluyeron preguntas sobre Canarias, ordenanzas propias de La Laguna, formulaciones ambiguas o materias redundantes.
+
 La auditoría abarca toda España. Se priorizan procesos de **Administrativo/a C1 de Administración General local** porque son los más parecidos a Padul. Las fuentes C2 o autonómicas solo se usarán para materias comunes coincidentes y siempre llevarán su nivel y organismo visibles.
 
 | Estado | Ámbito | Organismo y proceso | Fecha | Cuestionario | Plantilla definitiva |

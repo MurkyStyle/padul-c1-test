@@ -596,3 +596,9 @@ Se completó la clasificación del segundo ejercicio de Jerez de 2023. Se añadi
 Se completó asimismo la clasificación del cuestionario INAP C1 de promoción interna OEP 2018, incluidos sus tres supuestos y reservas. Se añadieron las preguntas II-6 y III-4, III-8 y III-10, cotejadas con la plantilla definitiva y, respectivamente, TREBEP, estructura presupuestaria local y LCSP. El examen aporta **49 preguntas compatibles**. Las restantes tratan órganos, créditos, retribuciones, relaciones de puestos o presupuestos propios de la Administración del Estado; incluyen además dos preguntas anuladas. La III-6 se retiró porque trasladar su supuesto presupuestario estatal al ámbito local producía una pregunta nueva que no debía mostrarse como oficial.
 
 Estado tras el cierre: **2.188 preguntas activas, 317 contrastadas con norma primaria y 1.871 pendientes**. Pruebas de cuestionario y persistencia correctas.
+
+## La Laguna, Administrativo C1 · 7 de diciembre de 2026
+
+Se revisó el primer ejercicio del 31/07/2026, modelos 1 y 2, con la plantilla publicada por el tribunal y la resolución posterior de alegaciones. El modelo 2 reordena las preguntas; no representa otro bloque de contenido. Se incorporaron **41 preguntas del modelo 1**, incluidas dos reservas (66 y 67), correspondientes a normas estatales y locales generales aplicables al temario de Padul. Sus respuestas se cotejaron con Constitución, LBRL, LPAC, LRJSP, LCSP, TREBEP, TRLRHL, LGS, TRRL, RBEL y LPRL según el caso. La pregunta 55 se marcó con la opción B conforme a la rectificación del tribunal, no con la A de la plantilla inicial.
+
+No se incorporaron las preguntas específicas del Estatuto canario ni de ordenanzas propias de La Laguna, ni las que precisan un supuesto local, tienen redacción problemática o repiten de forma sustancial otra pregunta del banco. Estado tras este lote: **2.229 preguntas activas, 358 contrastadas con norma primaria y 1.871 pendientes**.
