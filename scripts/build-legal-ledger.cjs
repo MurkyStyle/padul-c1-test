@@ -2,7 +2,6 @@ const fs=require('fs');
 const html=fs.readFileSync('dist/index.html','utf8');
 const Q=Function('return '+html.slice(html.indexOf('const Q=')+8,html.indexOf('];\nQ.forEach')+1))();
 const evidence={
- 'ia-legacy-15':['https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392','#a20'],
  'ia-legacy-17':['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a43'],
  'ia-legacy-18':['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a30'],
  'ia-legacy-19':['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a70'],

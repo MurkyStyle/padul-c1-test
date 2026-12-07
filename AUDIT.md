@@ -608,3 +608,9 @@ No se incorporaron las preguntas específicas del Estatuto canario ni de ordenan
 Se descargó el cuestionario del 12/09/2026 y se leyó visualmente la plantilla definitiva, que se publica como imagen. Se cotejaron las claves con los artículos citados de la Ley 39/2015 y del TREBEP. Se incorporaron **38 preguntas compatibles** (34 ordinarias y las reservas 2 a 5), con redacción adaptada y número original. El acuerdo municipal posterior confirma que la pregunta 35 está anulada; se excluyó. También quedaron fuera las preguntas 3 y 4 por referirse al acuerdo laboral propio de Zaragoza, y las 14, 24, 33 y reserva 1 por formulación ambigua o poco fiable para estudiar Padul.
 
 Estado tras el lote: **2.267 preguntas activas, 396 contrastadas con norma primaria y 1.871 pendientes**. Pruebas de cuestionario y persistencia correctas.
+
+## Retirada de práctica IA redundante · 7 de diciembre de 2026
+
+Se compararon por tema los enunciados de práctica con los oficiales y se retiraron **11 preguntas de práctica** que repetían la misma regla ya preguntada en un examen real: `ia-legacy-9`, `ia-legacy-15`, `ia-legacy-26`, `ia-legacy-36`, `ia-legacy-39`, `ia-legacy-47`, `ia-legacy-56`, `ia-legacy-68`, `ia-legacy-80`, `ia-t4-031` e `ia-32-dec2026-36`. La selección se hizo por contenido y respuesta, no solo por palabras coincidentes. El estado guardado descarta los identificadores retirados de fallos y del ciclo de preguntas ya usadas, evitando contadores obsoletos.
+
+Estado: **2.256 preguntas**: 1.777 oficiales y 479 de práctica IA. Hay **395 contrastadas con norma primaria** en el registro individual y 1.861 pendientes. Los 40 temas conservan al menos 20 preguntas; el menor banco tiene 22. Las preguntas de práctica restantes cubren, en parte, temas con menor disponibilidad de exámenes oficiales y se mantienen identificadas como no oficiales.
