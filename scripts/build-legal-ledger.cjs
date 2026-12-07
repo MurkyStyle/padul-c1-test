@@ -124,6 +124,28 @@ evidence['jerez-c1-2023-e2-r3']=['https://www.boe.es/buscar/act.php?id=BOE-A-201
 evidence['jerez-c1-2023-e2-r4']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a34'];
 for(const [n,a] of Object.entries({1:4,2:43,3:41,7:41,9:44,10:56,12:123,13:124,14:123,15:25}))evidence[`jerez-c1-pi-2026-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+a];
 evidence['jerez-c1-pi-2026-e2-q11']=[lbrl,'#a52'];
+// Jerez 2023, primer ejercicio: nuevo lote cotejado con plantilla definitiva.
+for(const [n,a] of Object.entries({1:1,2:1,3:56,4:57,7:125,8:123,9:103,71:103}))evidence[`jerez-c1-2023-e1-q${n}`]=[ce,'#a'+a];
+for(const [n,a] of Object.entries({13:60,14:47}))evidence[`jerez-c1-2023-e1-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2007-5825','#a'+a];
+for(const [n,a] of Object.entries({17:11,18:16,19:20,20:22}))evidence[`jerez-c1-2023-e1-q${n}`]=[lbrl,'#a'+a];
+for(const [n,a] of Object.entries({49:87,52:106,63:14,64:13,76:16,78:13}))evidence[`jerez-c1-2023-e1-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+a];
+for(const [n,a] of Object.entries({55:16,57:29,58:160}))evidence[`jerez-c1-2023-e1-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902','#a'+a];
+for(const [n,a] of Object.entries({10:2,59:32,61:25}))evidence[`jerez-c1-2023-e1-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a'+a];
+for(const [n,a] of Object.entries({67:30,68:52}))evidence[`jerez-c1-2023-e1-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-1990-9664','#a'+a];
+evidence['jerez-c1-2023-e1-q15']=['https://www.boe.es/buscar/act.php?id=BOE-A-1989-4370','#a3'];
+evidence['jerez-c1-2023-e1-q16']=['https://www.boe.es/buscar/act.php?id=BOE-A-2010-11491',''];
+evidence['jerez-c1-2023-e1-q24']=['https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672','#a197'];
+evidence['jerez-c1-2023-e1-q46']=['https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115','#a45'];
+evidence['jerez-c1-2023-e1-r1']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a43'];
+evidence['jerez-c1-2023-e1-r2']=[ce,'#a62'];
+evidence['jerez-c1-2023-e1-r8']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719','#a55'];
+for(const [n,a] of Object.entries({11:149,12:144}))evidence[`jerez-c1-2023-e1-q${n}`]=[ce,'#a'+a];
+evidence['jerez-c1-2023-e1-q51']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a114'];
+evidence['jerez-c1-2023-e1-q56']=['https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902','#a25'];
+evidence['jerez-c1-2023-e1-q62']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a28'];
+for(const [n,a] of Object.entries({5:68,6:69}))evidence[`jerez-c1-2023-e1-q${n}`]=[ce,'#a'+a];
+evidence['jerez-c1-2023-e1-q27']=['https://www.juntadeandalucia.es/boja/2006/31/1','#a74'];
+evidence['jerez-c1-2023-e1-q28']=['https://www.boe.es/buscar/act.php?id=BOE-A-1999-21488','#a37'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
