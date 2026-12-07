@@ -146,6 +146,14 @@ evidence['jerez-c1-2023-e1-q62']=['https://www.boe.es/buscar/act.php?id=BOE-A-20
 for(const [n,a] of Object.entries({5:68,6:69}))evidence[`jerez-c1-2023-e1-q${n}`]=[ce,'#a'+a];
 evidence['jerez-c1-2023-e1-q27']=['https://www.juntadeandalucia.es/boja/2006/31/1','#a74'];
 evidence['jerez-c1-2023-e1-q28']=['https://www.boe.es/buscar/act.php?id=BOE-A-1999-21488','#a37'];
+evidence['jerez-c1-2023-e2-q6']=['https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292','#a35'];
+evidence['jerez-c1-2023-e2-q8']=['https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115','#a8'];
+for(const [n,a] of Object.entries({17:42,19:20}))evidence[`jerez-c1-2023-e2-q${n}`]=['https://www.boe.es/buscar/act.php?id='+ (n==17?'BOE-A-2015-10565':'BOE-A-2013-12887'),'#a'+a];
+evidence['jerez-c1-2023-e2-q21']=['https://www.juntadeandalucia.es/boja/2014/124/1','#a33'];
+evidence['jerez-c1-2023-e2-q28']=['https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902','#a119'];
+evidence['inap-advo-pi-2018-s3-q4']=['https://www.boe.es/buscar/act.php?id=BOE-A-2008-19916','#anexo-iii'];
+for(const [n,a] of Object.entries({8:235,10:117}))evidence[`inap-advo-pi-2018-s3-q${n}`]=['https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902','#a'+a];
+evidence['inap-advo-pi-2018-s2-q6']=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719','#a67'];
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
