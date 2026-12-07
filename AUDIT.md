@@ -552,3 +552,17 @@ Se trasladó `las-gabias-c1-2024-q21` del tema 12 al 35 porque la desafectación
 Se contrastaron otras 20 preguntas del tema 17 con la [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565), en particular sus artículos 16, 17, 26 a 28, 31 y 70. El registro queda en **2.070 preguntas activas, 142 contrastadas y 1.928 pendientes**.
 
 El enunciado de `ia-legacy-64` atribuía el índice autenticado a los documentos en lugar del expediente remitido. Se reformuló conforme al art. 70.3. El de `granada-c1-2024-q45` se precisó para indicar que el índice numerado se exige cuando se remite el expediente (art. 70.2); la procedencia indica la precisión editorial. La referencia genérica de `junta-c21000-2025-q19` se sustituyó por el art. 26.2.c. Las restantes preguntas del tema 17 siguen pendientes de contraste individual.
+
+## Procedimiento y cierre del tema 17 · 7 de diciembre de 2026
+
+Se cerró la revisión de las 33 preguntas activas del tema 17 y de las 46 del tema 16. El registro queda en **2.070 preguntas activas, 199 contrastadas con normativa primaria y 1.871 pendientes**. Para el tema 16 se cotejaron enunciados, alternativas y claves con la [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) y la [Ley 40/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566). El tema 17 se completó con ambas normas, según la materia de cada pregunta.
+
+Correcciones del tema 16:
+
+- `granada-c1-2025-q35`: clave cambiada a «Se suspende necesariamente» y referencia corregida al art. 22.2.a de la Ley 39/2015; se modificó la otra alternativa para eliminar ambigüedad.
+- `las-gabias-c1-2024-q37`: el calendario se publica **antes** del comienzo de cada año, según el art. 30.7.
+- `malaga-c1-2021-q20`: se añadió la salvedad legal o europea al cómputo de horas, según el art. 30.1.
+- `cadiz-dip-c1-2026-a-q23`: se precisó un distractor que también podía leerse como verdadero, conforme al art. 23.
+- `armilla-c1-2024-q16`: la referencia genérica se sustituyó por el art. 22.1.d.
+
+La procedencia de las preguntas modificadas distingue las precisiones editoriales de la redacción del examen. Sigue pendiente el contraste normativo individual del resto del banco y, por separado, la comprobación de cada plantilla original.

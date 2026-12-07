@@ -61,7 +61,7 @@ for(const q of Q.filter(q=>String(q[0])==='12')){
   evidence[q[8]]=[source,article?'#'+(source===rof?'art':'a')+article:''];
 }
 evidence['las-gabias-c1-2024-q21']=['https://www.boe.es/buscar/act.php?id=BOE-A-1999-21488','#a6'];
-// Tema 17: contraste individual con los arts. 16, 26-28, 31 y 70 LPAC.
+// Tema 17: contraste individual con la LPAC.
 for(const [id,article] of Object.entries({
  'ia-legacy-64':70,'granada-c1-2025-q39':31,'junta-c21000-2025-q19':26,
  'inap-advo-l-2020-q11':16,'las-gabias-c1-2024-q38':70,
@@ -74,6 +74,24 @@ for(const [id,article] of Object.entries({
  'jcyl-c1-2026-64':26,'jcyl-c1-2025-62':26,
  'jcyl-c1-2025-64':17
 }))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+article];
+for(const [id,article] of Object.entries({
+ 'inap-advo-l-2020-q40':16,'malaga-c1-2021-q27':16,
+ 'ss-c1-l-2025-a-q15':36,'ss-c1-l-extra-2025-q15':35,
+ 'cadiz-dip-c1-2026-a-q41':39,'cadiz-dip-c1-2026-a-r3':48,
+ 'sevilla-ayto-c1-2026-m1-q86':47,'sevilla-ayto-c1-2026-m1-q85':35,
+ 'sevilla-ayto-c1-2026-m1-q88':108,'junta-c1-2021-q99':27
+}))evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565','#a'+article];
+for(const id of ['jcyl-c1-2025-63','clm-c1-2025-17'])evidence[id]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566','#a46'];
+// Tema 16: revisión de todas las alternativas de las preguntas basadas en la LPAC.
+for(const q of Q.filter(q=>String(q[0])==='16'&&/Ley 39\/2015/.test(q[6]))){
+  const article=q[6].match(/art(?:s|ículos?)?\. ?(\d+)/i)?.[1];
+  evidence[q[8]]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565',article?'#a'+article:''];
+}
+// Tema 16: revisión de todas las alternativas de las preguntas basadas en la LRJSP.
+for(const q of Q.filter(q=>String(q[0])==='16'&&/Ley 40\/2015/.test(q[6]))){
+  const article=q[6].match(/art(?:ículo)?\. ?(\d+)/i)?.[1];
+  evidence[q[8]]=['https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566',article?'#a'+article:''];
+}
 function csv(x){return '"'+String(x??'').replaceAll('"','""')+'"'}
 const ids=new Set(Q.map(q=>q[8]));
 for(const id of Object.keys(evidence))if(!ids.has(id))throw Error('Evidencia sin pregunta activa: '+id);
